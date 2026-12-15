@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "vite build",
     "test": "node --test tests/model.test.js",
-    "browser": "node tests/browser.mjs"
+    "browser": "node tests/browser.mjs",
+    "data": "node scripts/data.js"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",

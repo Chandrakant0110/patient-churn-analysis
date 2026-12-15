@@ -20,7 +20,7 @@ test("holdout labels and billing never enter training", () => {
     rows.map((r) => ({
       ...r,
       value: 0,
-      churn: r.month === "2026-11" ? 1 - r.churn : r.churn,
+      churn: r.month === "2026-10" ? 1 - r.churn : r.churn,
     })),
   );
   assert.deepEqual(
@@ -39,4 +39,36 @@ test("reject bad data and time overlap", () => {
       ),
     /training/,
   );
+});
+import { readFileSync } from "node:fs";
+import Papa from "papaparse";
+test("published data splits reproduce scores and metrics", () => {
+  const read = (f) =>
+    Papa.parse(readFileSync(f + ".csv", "utf8"), {
+      header: true,
+      skipEmptyLines: true,
+    }).data;
+  const raw = read("data/raw/synthetic");
+  assert.deepEqual(validate(raw), sample());
+  assert.deepEqual(
+    ["train", "test", "forecast"].flatMap((k) => read("data/splits/" + k)),
+    raw,
+  );
+  const a = analyze(raw);
+  const report = JSON.parse(readFileSync("reports/metrics.json"));
+  assert(Math.abs(a.auc - report.auc) < 1e-10);
+  assert.deepEqual(a.metrics.cutoffs, report.cutoffs);
+  assert(a.metrics.brier < a.metrics.baselineBrier);
+  assert.equal(a.test, 504);
+  for (const [file, rows] of [
+    ["scores", a.current],
+    ["holdout", a.holdout],
+  ]) {
+    const saved = read("reports/" + file);
+    assert.equal(saved.length, rows.length);
+    saved.forEach((r, i) => {
+      assert.equal(r.id, rows[i].id);
+      assert(Math.abs(Number(r.p) - rows[i].p) < 1e-10);
+    });
+  }
 });

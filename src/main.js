@@ -82,6 +82,16 @@ function render() {
     },
   );
   const last = groups.at(-1);
+  const previous = groups.at(-2);
+  const delta = previous ? (last.rate - previous.rate) * 100 : 0;
+  $("#trend").textContent = previous
+    ? (delta > 0 ? "+" : "") +
+      delta.toFixed(1) +
+      " pp vs " +
+      date(previous.month)
+    : "";
+  $("#trend").className = delta > 0 ? "up" : "down";
+
   $("#dates").textContent =
     view === 3
       ? "All departments · Logistic regression"
@@ -160,7 +170,7 @@ function render() {
           x: {
             grid: { display: false },
             ticks: {
-              callback: (i) => date(points[i].month).slice(0, 3),
+              callback: (i) => date(points[i].month).replace(" 20", " ’"),
               maxRotation: 0,
             },
           },
@@ -219,16 +229,47 @@ function render() {
           pct(1 - g.rate),
         ]),
     );
-  $("#model").innerHTML =
-    "<h2>Holdout ROC-AUC · " +
-    data.auc.toFixed(3) +
-    "</h2><p>Trained on " +
-    data.train +
-    " earlier patients. Tested on " +
-    data.test +
-    " patients due in " +
-    date(data.past.at(-1).month) +
-    ".</p><p>Inputs include days since last visit, missed appointments and completed visits. The model estimates the chance of missing the 30-day return window. Billing value is excluded from training.</p><p>Scores are exploratory. Confirm eligibility and outreach preferences before follow-up.</p>";
+  const m = data.metrics;
+  $("#model").innerHTML = `
+  <h2>Out-of-time evaluation · ${date(data.past.at(-1).month)}</h2>
+  <p>Trained on ${data.train.toLocaleString("en-IN")} earlier records. Evaluated on ${data.test} patients with known outcomes.</p>
+  <div class="results">${[
+    ["ROC-AUC", data.auc],
+    ["Brier score", m.brier],
+    ["Baseline Brier", m.baselineBrier],
+  ]
+    .map(([label, n]) => `<div>${label}<b>${n.toFixed(3)}</b></div>`)
+    .join("")}</div>
+  <p>ROC-AUC measures how well the model ranks patients. Lower Brier scores indicate smaller probability errors. The baseline assigns the training churn rate of ${pct(m.baseline)} to everyone.</p>
+  <h2>Follow-up thresholds</h2>
+  ${table(
+    [
+      "Cutoff",
+      "Flagged",
+      "True positives",
+      "Missed cases",
+      "Precision",
+      "Recall",
+    ],
+    m.cutoffs.map((c) => [
+      pct(c.threshold),
+      c.tp + c.fp,
+      c.tp,
+      c.fn,
+      c.precision === null ? "—" : pct(c.precision),
+      pct(c.recall),
+    ]),
+  )}
+  <h2>What drives the score?</h2>
+  <p>Each bar shows the change in log odds of churn for a one-standard-deviation increase, holding other inputs fixed. Billing and department are excluded.</p>
+  ${data.model.weights
+    .slice(1)
+    .map(
+      (w, i) =>
+        `<div class="weight"><span>${["Days since visit", "Missed visits", "Completed visits"][i]}</span><div><i style="width:${Math.min(50, Math.abs(w) * 40)}%;${w < 0 ? "right:50%;background:#0b907b" : "left:50%;background:#e67d61"}"></i></div><b>${w > 0 ? "+" : ""}${w.toFixed(2)}</b></div>`,
+    )
+    .join("")}
+  <p>These associations do not establish causes. Confirm follow-up eligibility before outreach.</p>`;
   scores();
   createIcons({
     icons: {

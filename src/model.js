@@ -15,7 +15,11 @@ export function sample() {
   const int = (n) => Math.floor(rand() * n);
   const rows = [];
   for (let i = 0; i < 19; i++) {
-    const month = new Date(Date.UTC(2025, 5 + i)).toISOString().slice(0, 7);
+    const month = new Date(
+      Date.UTC(2025, 3 + i + Number(i >= 17) + Number(i === 18)),
+    )
+      .toISOString()
+      .slice(0, 7);
     for (let j = 0; j < 300 + i * 12; j++) {
       const days = 5 + int(86),
         missed = Math.floor(rand() ** 2 * 4),
@@ -81,12 +85,15 @@ function standardizer(train) {
     );
     return { mean, sd };
   });
-  return (r) => [
-    1,
-    ...keys.map((k, i) =>
-      stats[i].sd ? (r[k] - stats[i].mean) / stats[i].sd : 0,
-    ),
-  ];
+  return {
+    scaling: keys.map((key, i) => ({ key, ...stats[i] })),
+    transform: (r) => [
+      1,
+      ...keys.map((k, i) =>
+        stats[i].sd ? (r[k] - stats[i].mean) / stats[i].sd : 0,
+      ),
+    ],
+  };
 }
 const predict = (w, x) => sigmoid(w.reduce((s, v, i) => s + v * x[i], 0));
 export function analyze(input) {
@@ -108,7 +115,7 @@ export function analyze(input) {
       "Use 30+ training records, a later test month (both sets need both labels), then one unlabeled month.",
     );
   const w = [0, 0, 0, 0];
-  const features = standardizer(train);
+  const { scaling, transform: features } = standardizer(train);
   const xs = train.map(features);
   for (let epoch = 0; epoch < 120; epoch++) {
     let grad = w.map(() => 0);
@@ -136,7 +143,37 @@ export function analyze(input) {
     neg += negative;
     i = j;
   }
+  const evaluate = (threshold) => {
+    let tp = 0,
+      fp = 0,
+      tn = 0,
+      fn = 0;
+    for (const r of sorted) {
+      if (r.p >= threshold) r.churn ? tp++ : fp++;
+      else r.churn ? fn++ : tn++;
+    }
+    return {
+      threshold,
+      tp,
+      fp,
+      tn,
+      fn,
+      precision: tp + fp ? tp / (tp + fp) : null,
+      recall: tp / (tp + fn),
+    };
+  };
+  const baseline = train.reduce((sum, r) => sum + r.churn, 0) / train.length;
+  const brier = (fn) =>
+    sorted.reduce((sum, r) => sum + (fn(r) - r.churn) ** 2, 0) / sorted.length;
   return {
+    model: { scaling, weights: w },
+    holdout: sorted,
+    metrics: {
+      brier: brier((r) => r.p),
+      baselineBrier: brier(() => baseline),
+      baseline,
+      cutoffs: [0.3, 0.5, 0.6].map(evaluate),
+    },
     past,
     auc: wins / neg / (test.length - neg),
     train: train.length,

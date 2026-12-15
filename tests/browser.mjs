@@ -9,6 +9,10 @@ try {
   await p.waitForSelector("td");
   await p.evaluate(() => document.fonts.ready);
   await p.screenshot({ path: "/private/tmp/careloop.png" });
+  await p.getByRole("button", { name: "Model", exact: true }).click();
+  await p.waitForSelector("#model .weight");
+  await p.screenshot({ path: "/private/tmp/model-careloop.png" });
+  await p.getByRole("button", { name: "Overview", exact: true }).click();
   await p.click(".legend:last-child");
   assert.equal(await p.inputValue("#band"), "High");
   await p.fill("[type=search]", "no-match");

@@ -418,3 +418,90 @@ a {
     width: 150px;
   }
 }
+aside {
+  background: #102f39;
+  color: white;
+  border: none;
+}
+aside button {
+  color: #c2d5dc;
+  background: transparent;
+}
+aside button.active,
+aside button:hover {
+  background: #204b52;
+  color: #85f2d9;
+}
+.bottom small {
+  color: #aac1c6;
+}
+#source {
+  background: #e9f7f3;
+  color: #146552;
+  padding: 7px 12px;
+  border-radius: 18px;
+  width: fit-content;
+}
+#trend {
+  margin-top: 4px;
+}
+.up {
+  color: #ac432a;
+}
+.down {
+  color: #07715d;
+}
+.results {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.results div {
+  padding: 18px;
+  border-radius: 12px;
+  color: #29565b;
+  background: #eaf6f5;
+}
+.results b {
+  display: block;
+  font-size: 28px;
+  margin-top: 6px;
+}
+.weight {
+  display: grid;
+  grid-template-columns: 130px 1fr 60px;
+  align-items: center;
+  gap: 14px;
+  margin: 14px 0;
+}
+.weight div {
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #f2f5f8 49.7%, #acbac4 50%, #f2f5f8 50.3%);
+  position: relative;
+}
+.weight i {
+  position: absolute;
+  height: 100%;
+  border-radius: 4px;
+}
+tbody tr:hover {
+  background: #f5faf9;
+}
+@media (max-width: 650px) {
+  .results div {
+    padding: 10px;
+    font-size: 12px;
+  }
+  .results b {
+    font-size: 18px;
+  }
+  .weight {
+    grid-template-columns: 100px 1fr 45px;
+    font-size: 12px;
+  }
+  #source {
+    margin-right: 30%;
+  }
+}

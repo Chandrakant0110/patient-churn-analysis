@@ -33,10 +33,13 @@
           <div class="graphs">
             <article>
               <div class="row">
-                <h2>Churn trend</h2>
+                <div>
+                  <h2>Churn trend</h2>
+                  <small id="trend"></small>
+                </div>
                 <select id="range" aria-label="Trend months">
-                  <option value="12">Last 12 months</option>
-                  <option value="6">Last 6 months</option>
+                  <option value="12">Last 12 cohorts</option>
+                  <option value="6">Last 6 cohorts</option>
                 </select>
               </div>
               <div class="plot"><canvas></canvas></div>

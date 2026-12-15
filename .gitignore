@@ -4,3 +4,9 @@ dist/
 .env*
 *.csv
 !public/sample.csv
+!data/raw/synthetic.csv
+!data/splits/train.csv
+!data/splits/test.csv
+!data/splits/forecast.csv
+!reports/holdout.csv
+!reports/scores.csv
