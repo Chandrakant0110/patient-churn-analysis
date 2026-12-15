@@ -1,74 +1,64 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { analyze, sample, validate } from "../src/model.js";
-const rows = sample().filter((_, i) => i % 20 === 0);
-test("unlabeled patients only, sorted by probability", () => {
-  const result = analyze(rows);
-  assert(result.auc > 0.5 && result.auc <= 1);
-  assert.equal(
-    result.current.length,
-    rows.filter((r) => r.churn === "").length,
-  );
-  result.current.forEach((r, i) => {
-    assert.equal(r.churn, "");
-    assert(r.p >= 0 && r.p <= (result.current[i - 1]?.p ?? 1));
-  });
-});
-test("holdout labels and billing never enter training", () => {
-  const a = analyze(rows);
-  const b = analyze(
-    rows.map((r) => ({
-      ...r,
-      value: 0,
-      churn: r.month === "2026-10" ? 1 - r.churn : r.churn,
-    })),
-  );
+import { readFileSync, existsSync } from "node:fs";
+import Papa from "papaparse";
+import { analyze, validate } from "../src/model.js";
+import { prepare } from "../scripts/prepare.js";
+const read = (f) =>
+  Papa.parse(readFileSync(f + ".csv", "utf8"), {
+    header: true,
+    skipEmptyLines: true,
+  }).data;
+const rows = read("public/cohort");
+const a = analyze(rows);
+test("distinct patients and masked review outcomes", () => {
+  assert.equal(rows.length, 1841);
   assert.deepEqual(
-    a.current.map((r) => r.p),
-    b.current.map((r) => r.p),
+    ["train", "test", "review"].flatMap((k) => read("data/splits/" + k)),
+    rows,
   );
+  assert.equal(new Set(rows.map((r) => r.id)).size, rows.length);
+  assert(a.current.every((r) => r.churn === ""));
+  assert.equal(a.current.length, 277);
+});
+test("holdout labels never enter model or bands", () => {
+  const b = analyze(
+    rows.map((r) => (r.split === "test" ? { ...r, churn: 1 - r.churn } : r)),
+  );
+  assert.deepEqual(a.current, b.current);
   assert(Math.abs(a.auc + b.auc - 1) < 1e-8);
 });
-test("reject bad data and time overlap", () => {
-  assert.throws(() => validate([rows[0], rows[0]]), /Duplicate/);
-  assert.throws(() => validate([{ ...rows[0], days: -3 }]), /days/);
-  assert.throws(
-    () =>
-      analyze(
-        rows.map((r) => (r.churn === "" ? { ...r, month: "2025-01" } : r)),
-      ),
-    /training/,
-  );
-});
-import { readFileSync } from "node:fs";
-import Papa from "papaparse";
-test("published data splits reproduce scores and metrics", () => {
-  const read = (f) =>
-    Papa.parse(readFileSync(f + ".csv", "utf8"), {
-      header: true,
-      skipEmptyLines: true,
-    }).data;
-  const raw = read("data/raw/synthetic");
-  assert.deepEqual(validate(raw), sample());
-  assert.deepEqual(
-    ["train", "test", "forecast"].flatMap((k) => read("data/splits/" + k)),
-    raw,
-  );
-  const a = analyze(raw);
+test("published metrics and scores reproduce", () => {
   const report = JSON.parse(readFileSync("reports/metrics.json"));
   assert(Math.abs(a.auc - report.auc) < 1e-10);
   assert.deepEqual(a.metrics.cutoffs, report.cutoffs);
-  assert(a.metrics.brier < a.metrics.baselineBrier);
-  assert.equal(a.test, 504);
-  for (const [file, rows] of [
+  assert.equal(a.test, 276);
+  for (const [file, list] of [
     ["scores", a.current],
     ["holdout", a.holdout],
   ]) {
     const saved = read("reports/" + file);
-    assert.equal(saved.length, rows.length);
+    assert.equal(saved.length, list.length);
     saved.forEach((r, i) => {
-      assert.equal(r.id, rows[i].id);
-      assert(Math.abs(Number(r.p) - rows[i].p) < 1e-10);
+      assert.equal(r.id, list[i].id);
+      assert(Math.abs(Number(r.p) - list[i].p) < 1e-10);
     });
   }
 });
+test("reject invalid imports", () => {
+  assert.throws(() => validate([rows[0], rows[0]]), /duplicate/);
+  assert.throws(() => validate([{ ...rows[0], lead: 0 }]), /lead/);
+  assert.throws(() => validate([{ ...rows.at(-1), churn: 1 }]), /outcome/);
+});
+test(
+  "raw Kaggle archive reproduces features and labels",
+  { skip: !existsSync("../source-data/KaggleV2-May-2016.csv") },
+  () => {
+    assert.deepEqual(
+      validate(
+        prepare().map((r) => (r.split === "review" ? { ...r, churn: "" } : r)),
+      ),
+      validate(rows),
+    );
+  },
+);

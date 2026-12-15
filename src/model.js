@@ -1,83 +1,47 @@
 export const columns = [
   "id",
-  "month",
-  "department",
+  "date",
   "days",
   "missed",
   "visits",
-  "value",
+  "lead",
   "churn",
+  "split",
 ];
 const sigmoid = (x) => 1 / (1 + Math.exp(-x));
-export function sample() {
-  let seed = 37;
-  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const int = (n) => Math.floor(rand() * n);
-  const rows = [];
-  for (let i = 0; i < 19; i++) {
-    const month = new Date(
-      Date.UTC(2025, 3 + i + Number(i >= 17) + Number(i === 18)),
-    )
-      .toISOString()
-      .slice(0, 7);
-    for (let j = 0; j < 300 + i * 12; j++) {
-      const days = 5 + int(86),
-        missed = Math.floor(rand() ** 2 * 4),
-        visits = 1 + int(10);
-      const risk = sigmoid(
-        -2.9 +
-          days * 0.034 +
-          missed * 0.8 -
-          visits * 0.23 +
-          0.34 * Math.sin(i * 1.5),
-      );
-      rows.push({
-        id: "PT-" + (10001 + rows.length),
-        month,
-        department: [
-          "Cardiology",
-          "Neurology",
-          "Orthopedics",
-          "General care",
-          "Pediatrics",
-        ][int(5)],
-        days,
-        missed,
-        visits,
-        value: 500 + int(40) * 100,
-        churn: i === 18 ? "" : Number(rand() < risk),
-      });
-    }
-  }
-  return rows;
-}
 export function validate(data) {
   const seen = new Set();
   return data.map((row, i) => {
-    const r = {};
-    for (const k of columns) {
-      const s = String(row[k] ?? "").trim();
-      const valid =
-        k === "id"
-          ? /^[a-zA-Z0-9_-]{1,32}$/.test(s)
-          : k === "department"
-            ? /^[a-zA-Z][a-zA-Z &-]{0,39}$/.test(s)
-            : k === "month"
-              ? /^20\d\d-(0[1-9]|1[012])$/.test(s)
-              : k === "churn"
-                ? /^[01]?$/.test(s)
-                : /^\d{1,7}$/.test(s);
-      if (!valid) throw Error("Row " + (i + 2) + " has invalid " + k);
-      r[k] =
-        ["id", "month", "department"].includes(k) || s === "" ? s : Number(s);
-    }
-    if (seen.has(r.id)) throw Error("Duplicate patient ID on row " + (i + 2));
+    const r = Object.fromEntries(
+      columns.map((k) => [k, String(row[k] ?? "").trim()]),
+    );
+    if (!/^[a-zA-Z0-9_-]{1,32}$/.test(r.id) || seen.has(r.id))
+      throw Error("Invalid or duplicate ID on row " + (i + 2));
     seen.add(r.id);
+    if (
+      !/^20\d\d-\d\d-\d\d$/.test(r.date) ||
+      !Number.isFinite(Date.parse(r.date)) ||
+      new Date(r.date).toISOString().slice(0, 10) !== r.date
+    )
+      throw Error("Invalid date on row " + (i + 2));
+    for (const k of ["days", "missed", "visits", "lead"]) {
+      if (!/^\d{1,5}$/.test(r[k]) || (k !== "missed" && !Number(r[k])))
+        throw Error("Invalid " + k + " on row " + (i + 2));
+      r[k] = Number(r[k]);
+    }
+    if (
+      !["train", "test", "review"].includes(r.split) ||
+      !(r.split === "review" ? r.churn === "" : /^[01]$/.test(r.churn))
+    )
+      throw Error("Check split and outcome on row " + (i + 2));
+    if (r.churn !== "") r.churn = Number(r.churn);
+    r.group =
+      r.lead <= 7 ? "1–7 days" : r.lead <= 14 ? "8–14 days" : "15+ days";
     return r;
   });
 }
 function standardizer(train) {
-  const keys = ["days", "missed", "visits"];
+  const keys = ["days", "missed", "visits", "lead"];
   const stats = keys.map((k) => {
     const mean = train.reduce((s, r) => s + r[k], 0) / train.length;
     const sd = Math.sqrt(
@@ -99,22 +63,20 @@ const predict = (w, x) => sigmoid(w.reduce((s, v, i) => s + v * x[i], 0));
 export function analyze(input) {
   const rows = validate(input);
   const past = rows
-    .filter((r) => r.churn !== "")
-    .sort((a, b) => a.month.localeCompare(b.month));
-  const current = rows.filter((r) => r.churn === "");
-  const last = past.at(-1)?.month;
-  const train = past.filter((r) => r.month < last),
-    test = past.filter((r) => r.month === last);
+    .filter((r) => r.split !== "review")
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const train = rows.filter((r) => r.split === "train"),
+    test = rows.filter((r) => r.split === "test"),
+    current = rows.filter((r) => r.split === "review");
   if (
     !current.length ||
-    current.some((r) => r.month <= last || r.month !== current[0].month) ||
     train.length < 30 ||
-    [train, test].some((set) => new Set(set.map((r) => r.churn)).size < 2)
+    [train, test].some((rs) => new Set(rs.map((r) => r.churn)).size !== 2)
   )
     throw Error(
-      "Use 30+ training records, a later test month (both sets need both labels), then one unlabeled month.",
+      "Provide 30+ training rows, a test set with both outcomes and unlabeled review rows.",
     );
-  const w = [0, 0, 0, 0];
+  const w = [0, 0, 0, 0, 0];
   const { scaling, transform: features } = standardizer(train);
   const xs = train.map(features);
   for (let epoch = 0; epoch < 120; epoch++) {
@@ -128,6 +90,9 @@ export function analyze(input) {
     );
   }
   const score = (r) => predict(w, features(r));
+  const trainingScores = train.map(score).sort((a, b) => a - b);
+  const quantile = (q) => trainingScores[Math.floor(q * trainingScores.length)];
+  const cutoffs = [quantile(0.5), quantile(0.75), quantile(0.9)];
   let wins = 0,
     neg = 0;
   const sorted = test
@@ -172,7 +137,7 @@ export function analyze(input) {
       brier: brier((r) => r.p),
       baselineBrier: brier(() => baseline),
       baseline,
-      cutoffs: [0.3, 0.5, 0.6].map(evaluate),
+      cutoffs: cutoffs.map(evaluate),
     },
     past,
     auc: wins / neg / (test.length - neg),
@@ -184,12 +149,12 @@ export function analyze(input) {
         return {
           ...r,
           p,
-          band: p >= 0.6 ? "High" : p >= 0.3 ? "Medium" : "Low",
+          band: p >= cutoffs[2] ? "High" : p >= cutoffs[0] ? "Medium" : "Low",
           action:
             r.missed >= 2
               ? "Review missed visits and offer a new slot."
-              : r.days >= 60
-                ? "Check whether follow-up is overdue."
+              : r.lead > 14
+                ? "Check availability after a long booking delay."
                 : "Confirm the next visit and reminder preference.",
         };
       })

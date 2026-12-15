@@ -1,57 +1,43 @@
-# Careloop — patient retention analytics
+# Careloop · Patient retention analytics
 
-Explore monthly return rates, rank patients for follow-up and export scores. The dashboard starts with deterministic synthetic records. CSV import replaces the demo in memory. Reload to reset.
+Can prior attendance and booking delay help identify patients who will miss their next appointment and remain absent for 30 days?
 
-![Dashboard with simulated patients](docs/overview.png)
+[Overview](docs/overview.png) · [Evaluation](docs/model.png) · [Metrics](reports/metrics.json) · [Prepared CSV](public/cohort.csv)
 
-## Run locally
+![Dashboard](docs/overview.png)
 
-Use Node 22.12+ or Node 24+. Run `npm ci`, then `npm run dev`. Open the printed loopback URL. Use `npm test` for model checks and `npm run build` for a static bundle in dist. With Google Chrome installed and the dev server on port 5173, run `npm run browser` for an end-to-end smoke test.
+## Data and endpoint
 
-## Cohort definition
+Source: [Medical Appointment No Shows, version 5](https://www.kaggle.com/datasets/joniarroba/noshowappointments), Joni Hoppen / Aquarela Analytics, Vitória, Brazil. Original data and shared adaptations are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Retain attribution, share adaptations under the same license and respect the noncommercial restriction. The source provides appointment attendance. The non-return label is derived here.
 
-Only include patients expected to return. Take one snapshot per unique patient at their follow-up due date. A patient churns if they do not return within 30 days. Include completed months only after the entire observation window closes. Leave a gap before the forecast month if necessary. Use one consistent definition across departments.
+- Start with 110,527 appointments from April 29 to June 8, 2016. Exclude five bookings with negative lead times. Treat each distinct source patient identifier as one person.
+- Collapse visits on the same day. Any attendance counts as a return. Use the longest booking lead on that date.
+- For each patient select the first date booked at least one day ahead with an earlier observed attendance and 30 full days of subsequent observation. Six eligible appointment dates fall between May 2 and May 9.
+- Score immediately before that date. Inputs are days since last attendance, earlier missed days, earlier attended days and advance booking days. The short observation window limits available history.
+- Set churn to 1 only if no attendance occurs on the scheduled date or through day 30. A missed appointment followed by a return counts as retained. Care elsewhere and permanent provider departure are unobservable.
 
-Use [the synthetic CSV](public/sample.csv) as a template. Keep the header and order unchanged. Limit the file to 2 MB.
+## Evaluation
 
-| Field | Meaning |
-|---|---|
-| id | Unique pseudonym, 1–32 letters, digits, underscores or hyphens |
-| month | Due month in YYYY-MM |
-| department | English department name |
-| days | Days since last visit at snapshot |
-| missed | Missed appointments in the preceding year |
-| visits | Completed visits in the preceding year |
-| value | Expected visit value in whole INR |
-| churn | 1 for churn, 0 for return, blank for the single forecast month |
+Patient identifiers are hashed for deterministic ordering, replaced with sequential study IDs and omitted from model features. One row per person. This is a retrospective patient split across the same dates, with no prospective validation.
 
-Use nonnegative integers up to seven digits. Supply at least 30 training rows, one later labeled month for testing and a newer unlabeled month for scoring. Both training and test sets need examples of both outcomes.
-
-## Interpretation and limits
-
-The browser fits L2-regularized logistic regression on standardized days, missed and visits. Scaling uses training rows only. The last labeled month is held out for ROC-AUC. Department filters change the displayed population without retraining. Risk bands use 30% and 60% cutoffs. Export respects the visible score filters on Overview and Patients.
-
-Revenue at risk sums predicted probability times visit value. It is a scenario estimate. Follow-up suggestions are simple rules based on missed visits and recency. Synthetic performance does not establish accuracy, calibration or fairness on actual patients. Use only de-identified demonstration data. No authentication, clinical validation or secure storage is provided. Exports remain on disk.
-
-## Reproduce the experiment
-
-Run `npm run data` to regenerate the following files from seed 37. Run `npm test` to compare the saved splits, probabilities and threshold counts with a fresh fit.
-
-| Dataset | Patients | Due months |
+| Split | Patients | Purpose |
 |---|---:|---|
-| [Raw synthetic snapshots](data/raw/synthetic.csv) | 7,752 | Apr 2025 – Dec 2026 |
-| [Training](data/splits/train.csv) | 6,732 | Apr 2025 – Aug 2026 |
-| [Holdout](data/splits/test.csv) | 504 | Oct 2026 |
-| [Forecast inputs](data/splits/forecast.csv) | 516 | Dec 2026 |
+| [Train](data/splits/train.csv) | 1,288 | Fit standardization, logistic regression and relative risk cutoffs |
+| [Test](data/splits/test.csv) | 276 | Evaluate on separate patients |
+| [Review](data/splits/review.csv) | 277 | Hide observed outcomes to demonstrate scoring |
 
-September and November provide time for 30-day outcomes to mature. The [generator](src/model.js) samples binary labels from a logistic function of visit history with seasonal variation. These are simulated snapshots. No hospital records or raw encounter logs were used. The downloadable sample contains every twentieth record.
+The dashboard summarizes 186 non-returns among 1,564 labeled patients (11.9%). Review scores are retrospective examples. No financial estimates are inferred.
 
-[Model parameters](reports/model.json) store the intercept followed by coefficients in scaling order. The fit uses 120 gradient steps, a learning rate of 0.4 and a 0.01 L2 penalty excluding the intercept.
+[Model weights](reports/model.json) use an intercept and four standardized inputs. Training uses 120 gradient steps, learning rate 0.4 and L2 penalty 0.01 excluding the intercept. Review bands start at the training median and 90th percentile. Ties are included.
 
-## Synthetic evaluation
+The [test predictions](reports/holdout.csv) yield ROC-AUC **0.564**, indicating weak discrimination. Brier score is 0.1046 versus 0.1053 for a constant training-prevalence prediction. At the training P90 threshold, 9 of 35 flagged patients did not return (25.7% precision). This captured 9 of 33 events (27.3% recall), missing 24. These results do not establish clinical utility or a reduction in churn. [Review scores](reports/scores.csv) include illustrative rule-based suggestions only.
 
-The [holdout predictions](reports/holdout.csv) yielded ROC-AUC 0.812 and a Brier score of 0.134 against 0.176 for the training prevalence baseline. At a 60% cutoff, 24 of 33 flagged patients churned, covering 24 of 115 churn events. A 30% cutoff identified 71 of 115 events while increasing the review list to 140. This illustrates a trade-off between workload and coverage. No actual reduction in churn or revenue loss has been measured.
+![Evaluation](docs/model.png)
 
-See [evaluation metrics](reports/metrics.json) and [forecast scores](reports/scores.csv). The forecast cohort has no outcomes and does not contribute to the performance estimates.
+## Run and reproduce
 
-![Model evaluation](docs/model.png)
+With Node 22.12+ run `npm ci`, `npm test`, then `npm run dev`. The browser fits the model from the prepared CSV. Run `npm run browser` with Chrome installed and the dev server at port 5173. Use `npm run build` to generate a static bundle.
+
+To regenerate from the source, download version 5 from the Kaggle link above. Extract KaggleV2-May-2016.csv to a sibling folder named source-data outside the app. Run `npm run data` then `npm test`. The [preparation script](scripts/prepare.js) verifies the SHA-256 digest. The raw reproduction test skips when the original CSV is absent.
+
+Imports use the prepared CSV header, unique study IDs and ISO dates. Assign each row to train, test or review. Leave review labels blank. Use de-identified data only. Imports stay in browser memory and reset on reload.

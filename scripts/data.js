@@ -1,32 +1,29 @@
 import { writeFileSync } from "node:fs";
 import Papa from "papaparse";
-import { sample, analyze } from "../src/model.js";
-const rows = sample();
-const { train, test, auc, model, metrics, holdout, current, past } =
-  analyze(rows);
+import { prepare } from "./prepare.js";
+import { analyze } from "../src/model.js";
+const rows = prepare().map((r) =>
+  r.split === "review" ? { ...r, churn: "" } : r,
+);
+const { train, test, auc, model, metrics, holdout, current } = analyze(rows);
 const csv = (file, records) =>
   writeFileSync(file + ".csv", Papa.unparse(records, { newline: "\n" }) + "\n");
 const json = (file, obj) =>
   writeFileSync(file + ".json", JSON.stringify(obj, null, 2) + "\n");
-csv("data/raw/synthetic", rows);
-csv("data/splits/train", past.slice(0, train));
-csv("data/splits/test", past.slice(train));
-csv(
-  "data/splits/forecast",
-  rows.filter((r) => r.churn === ""),
-);
+for (const split of ["train", "test", "review"])
+  csv(
+    "data/splits/" + split,
+    rows.filter((r) => r.split === split),
+  );
 csv("reports/holdout", holdout);
 csv("reports/scores", current);
-csv(
-  "public/sample",
-  rows.filter((_, i) => i % 20 === 0),
-);
+csv("public/cohort", rows);
 json("reports/model", model);
 json("reports/metrics", {
-  synthetic: true,
+  source: "joniarroba/noshowappointments v5",
   train,
   test,
-  forecast: current.length,
+  review: current.length,
   auc,
   ...metrics,
 });

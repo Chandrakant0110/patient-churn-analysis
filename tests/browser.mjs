@@ -18,10 +18,10 @@ try {
   await p.fill("[type=search]", "no-match");
   await p.waitForSelector("#scores p");
   await p.click("#upload");
-  await p.setInputFiles("[type=file]", "public/sample.csv");
+  await p.setInputFiles("[type=file]", "public/cohort.csv");
   await p.waitForSelector('#source:text("Imported data")');
   await p.selectOption("#dept", { index: 1 });
-  await p.selectOption("#range", "6");
+  await p.selectOption("#range", "3");
   await Promise.all([p.waitForEvent("download"), p.click("#export")]);
   await p.setViewportSize({ width: 390, height: 844 });
   for (const name of ["Overview", "Patients", "Cohorts", "Model"]) {

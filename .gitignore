@@ -3,10 +3,9 @@ dist/
 .DS_Store
 .env*
 *.csv
-!public/sample.csv
-!data/raw/synthetic.csv
+!public/cohort.csv
 !data/splits/train.csv
 !data/splits/test.csv
-!data/splits/forecast.csv
+!data/splits/review.csv
 !reports/holdout.csv
 !reports/scores.csv

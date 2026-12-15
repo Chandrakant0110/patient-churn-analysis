@@ -1,517 +1,278 @@
-id,month,department,days,missed,visits,value,churn,p,band,action
-PT-17257,2026-12,Orthopedics,90,3,1,1100,,0.8832819993084946,High,Review missed visits and offer a new slot.
-PT-17547,2026-12,Orthopedics,74,3,1,1500,,0.8249228426842969,High,Review missed visits and offer a new slot.
-PT-17354,2026-12,General care,80,3,2,2300,,0.8205081454134646,High,Review missed visits and offer a new slot.
-PT-17706,2026-12,Orthopedics,76,3,2,900,,0.8023962570812493,High,Review missed visits and offer a new slot.
-PT-17522,2026-12,Cardiology,80,3,3,4000,,0.7878212576236658,High,Review missed visits and offer a new slot.
-PT-17619,2026-12,General care,85,3,4,2800,,0.7776388455680517,High,Review missed visits and offer a new slot.
-PT-17625,2026-12,Neurology,69,3,2,2400,,0.7674632480014935,High,Review missed visits and offer a new slot.
-PT-17723,2026-12,Orthopedics,85,2,1,4000,,0.7603400805280321,High,Review missed visits and offer a new slot.
-PT-17653,2026-12,General care,67,3,2,800,,0.7567263447014596,High,Review missed visits and offer a new slot.
-PT-17580,2026-12,Cardiology,90,2,2,3600,,0.7492585947728991,High,Review missed visits and offer a new slot.
-PT-17245,2026-12,Cardiology,71,3,3,3800,,0.7398748271214558,High,Review missed visits and offer a new slot.
-PT-17601,2026-12,General care,55,3,1,600,,0.7285742758376443,High,Review missed visits and offer a new slot.
-PT-17306,2026-12,Pediatrics,62,3,2,3800,,0.7284446719555423,High,Review missed visits and offer a new slot.
-PT-17738,2026-12,Pediatrics,75,3,4,3600,,0.7222844032586998,High,Review missed visits and offer a new slot.
-PT-17716,2026-12,Pediatrics,60,3,2,3600,,0.7165715084002037,High,Review missed visits and offer a new slot.
-PT-17249,2026-12,General care,82,3,6,4400,,0.6785714093324036,High,Review missed visits and offer a new slot.
-PT-17311,2026-12,Neurology,89,3,7,2100,,0.6784284676131582,High,Review missed visits and offer a new slot.
-PT-17293,2026-12,General care,45,3,1,2300,,0.6662478597479096,High,Review missed visits and offer a new slot.
-PT-17553,2026-12,General care,73,3,5,700,,0.6656647677913662,High,Review missed visits and offer a new slot.
-PT-17386,2026-12,Pediatrics,51,3,2,4400,,0.6594836566112547,High,Review missed visits and offer a new slot.
-PT-17555,2026-12,General care,89,2,4,2800,,0.656817673745867,High,Review missed visits and offer a new slot.
-PT-17633,2026-12,Cardiology,84,3,7,2900,,0.6453107835619954,High,Review missed visits and offer a new slot.
-PT-17321,2026-12,General care,55,3,3,4300,,0.6391086234511814,High,Review missed visits and offer a new slot.
-PT-17615,2026-12,General care,76,3,6,2400,,0.638655079674812,High,Review missed visits and offer a new slot.
-PT-17682,2026-12,Neurology,65,2,1,2600,,0.6369773964596774,High,Review missed visits and offer a new slot.
-PT-17366,2026-12,Pediatrics,72,2,2,2800,,0.6368258573294646,High,Review missed visits and offer a new slot.
-PT-17488,2026-12,General care,72,2,2,3800,,0.6368258573294646,High,Review missed visits and offer a new slot.
-PT-17579,2026-12,Neurology,47,3,2,2900,,0.6324028334620814,High,Review missed visits and offer a new slot.
-PT-17449,2026-12,Orthopedics,53,3,3,2200,,0.625338424785092,High,Review missed visits and offer a new slot.
-PT-17319,2026-12,Cardiology,79,3,7,1000,,0.6107393545477169,High,Review missed visits and offer a new slot.
-PT-17350,2026-12,General care,59,2,1,600,,0.5949787903048469,Medium,Review missed visits and offer a new slot.
-PT-17659,2026-12,General care,59,2,1,3000,,0.5949787903048469,Medium,Review missed visits and offer a new slot.
-PT-17310,2026-12,Cardiology,55,3,4,1200,,0.5898984504025373,Medium,Review missed visits and offer a new slot.
-PT-17401,2026-12,General care,83,3,8,2500,,0.5892642027198834,Medium,Review missed visits and offer a new slot.
-PT-17482,2026-12,Orthopedics,58,2,1,4200,,0.5878228833364089,Medium,Review missed visits and offer a new slot.
-PT-17404,2026-12,Cardiology,86,2,5,4300,,0.5871876720210684,Medium,Review missed visits and offer a new slot.
-PT-17385,2026-12,Cardiology,65,3,6,800,,0.5606449262971073,Medium,Review missed visits and offer a new slot.
-PT-17448,2026-12,Pediatrics,54,2,1,4300,,0.5588552316008161,Medium,Review missed visits and offer a new slot.
-PT-17556,2026-12,Pediatrics,68,2,3,2800,,0.5585321055139555,Medium,Review missed visits and offer a new slot.
-PT-17574,2026-12,Pediatrics,78,1,1,3100,,0.5562554225151988,Medium,Check whether follow-up is overdue.
-PT-17391,2026-12,Pediatrics,43,3,3,900,,0.5538236208983155,Medium,Review missed visits and offer a new slot.
-PT-17379,2026-12,Neurology,74,2,4,2200,,0.551055864410713,Medium,Review missed visits and offer a new slot.
-PT-17583,2026-12,Neurology,81,2,5,1900,,0.5508937466562405,Medium,Review missed visits and offer a new slot.
-PT-17464,2026-12,Pediatrics,63,3,6,4300,,0.5460075617469696,Medium,Review missed visits and offer a new slot.
-PT-17691,2026-12,General care,59,2,2,3400,,0.5440441714685218,Medium,Review missed visits and offer a new slot.
-PT-17305,2026-12,Neurology,41,3,3,2700,,0.5391458064854011,Medium,Review missed visits and offer a new slot.
-PT-17640,2026-12,Pediatrics,48,3,4,3200,,0.5389829860042148,Medium,Review missed visits and offer a new slot.
-PT-17681,2026-12,General care,89,1,3,1500,,0.5339045220475205,Medium,Check whether follow-up is overdue.
-PT-17679,2026-12,General care,69,2,4,1800,,0.5142133635129218,Medium,Review missed visits and offer a new slot.
-PT-17481,2026-12,Neurology,79,3,9,700,,0.5086285137984067,Medium,Review missed visits and offer a new slot.
-PT-17692,2026-12,General care,61,2,3,700,,0.5069771136492253,Medium,Review missed visits and offer a new slot.
-PT-17375,2026-12,Cardiology,78,3,9,2600,,0.5012259202608407,Medium,Review missed visits and offer a new slot.
-PT-17469,2026-12,Orthopedics,43,2,1,600,,0.47770620778840467,Medium,Review missed visits and offer a new slot.
-PT-17735,2026-12,Neurology,71,2,5,3300,,0.47705226726860295,Medium,Review missed visits and offer a new slot.
-PT-17494,2026-12,Cardiology,60,3,7,4300,,0.4719691940976615,Medium,Review missed visits and offer a new slot.
-PT-17599,2026-12,General care,73,1,2,900,,0.46753515967112164,Medium,Check whether follow-up is overdue.
-PT-17638,2026-12,Pediatrics,80,1,3,2300,,0.46737203333144683,Medium,Check whether follow-up is overdue.
-PT-17327,2026-12,Cardiology,24,3,2,3800,,0.46541076351417016,Medium,Review missed visits and offer a new slot.
-PT-17605,2026-12,General care,73,3,9,4400,,0.4642696912583229,Medium,Review missed visits and offer a new slot.
-PT-17634,2026-12,Pediatrics,47,2,2,1800,,0.45543582219367595,Medium,Review missed visits and offer a new slot.
-PT-17606,2026-12,Pediatrics,82,2,7,2500,,0.45462334608518884,Medium,Review missed visits and offer a new slot.
-PT-17330,2026-12,Neurology,88,0,1,1900,,0.4503755290479907,Medium,Check whether follow-up is overdue.
-PT-17442,2026-12,Cardiology,38,2,1,2900,,0.44095101918367724,Medium,Review missed visits and offer a new slot.
-PT-17403,2026-12,Orthopedics,85,0,1,1100,,0.42849482081357293,Medium,Check whether follow-up is overdue.
-PT-17627,2026-12,Cardiology,61,3,8,4400,,0.4278621393280919,Medium,Review missed visits and offer a new slot.
-PT-17470,2026-12,Neurology,36,2,1,600,,0.4264057585696975,Medium,Review missed visits and offer a new slot.
-PT-17383,2026-12,Neurology,64,2,5,600,,0.4257647970564751,Medium,Review missed visits and offer a new slot.
-PT-17648,2026-12,Neurology,81,1,4,2400,,0.4233501494693727,Medium,Check whether follow-up is overdue.
-PT-17747,2026-12,General care,24,3,3,4300,,0.4142241122188954,Medium,Review missed visits and offer a new slot.
-PT-17598,2026-12,Neurology,52,3,7,2000,,0.4135882586519161,Medium,Review missed visits and offer a new slot.
-PT-17529,2026-12,Pediatrics,65,1,2,3100,,0.40927757521282165,Medium,Check whether follow-up is overdue.
-PT-17261,2026-12,Cardiology,82,0,1,1600,,0.40689017687124546,Medium,Check whether follow-up is overdue.
-PT-17376,2026-12,Pediatrics,82,0,1,3100,,0.40689017687124546,Medium,Check whether follow-up is overdue.
-PT-17272,2026-12,Cardiology,89,0,2,1800,,0.4067320469904854,Medium,Check whether follow-up is overdue.
-PT-17733,2026-12,General care,78,1,4,800,,0.40182252072953123,Medium,Check whether follow-up is overdue.
-PT-17511,2026-12,Neurology,29,3,4,1700,,0.39977253348342473,Medium,Review missed visits and offer a new slot.
-PT-17540,2026-12,Cardiology,88,0,2,4000,,0.39960640883543014,Medium,Check whether follow-up is overdue.
-PT-17328,2026-12,Neurology,88,2,9,3000,,0.39646212336351555,Medium,Review missed visits and offer a new slot.
-PT-17584,2026-12,Pediatrics,88,2,9,1400,,0.39646212336351555,Medium,Review missed visits and offer a new slot.
-PT-17283,2026-12,General care,42,3,6,2800,,0.392375612794032,Medium,Review missed visits and offer a new slot.
-PT-17433,2026-12,General care,59,2,5,3300,,0.3900217117312252,Medium,Review missed visits and offer a new slot.
-PT-17496,2026-12,General care,55,1,1,600,,0.3881396828718518,Medium,Confirm the next visit and reminder preference.
-PT-17329,2026-12,Pediatrics,62,1,2,1100,,0.38798407318824824,Medium,Check whether follow-up is overdue.
-PT-17343,2026-12,General care,76,1,4,1600,,0.38767292237675066,Medium,Check whether follow-up is overdue.
-PT-17729,2026-12,Pediatrics,86,0,2,3800,,0.385484558023599,Medium,Check whether follow-up is overdue.
-PT-17563,2026-12,General care,67,1,3,800,,0.3738636780990823,Medium,Check whether follow-up is overdue.
-PT-17487,2026-12,General care,73,1,4,4300,,0.3668054893352026,Medium,Check whether follow-up is overdue.
-PT-17650,2026-12,Orthopedics,76,0,1,3500,,0.3648166000653661,Medium,Check whether follow-up is overdue.
-PT-17359,2026-12,Neurology,31,3,5,1100,,0.3646733597858108,Medium,Review missed visits and offer a new slot.
-PT-17242,2026-12,Pediatrics,55,2,5,4200,,0.362235135204704,Medium,Review missed visits and offer a new slot.
-PT-17507,2026-12,Orthopedics,65,1,3,3000,,0.3601059176915857,Medium,Check whether follow-up is overdue.
-PT-17309,2026-12,Orthopedics,89,0,3,500,,0.3576810386596138,Medium,Check whether follow-up is overdue.
-PT-17637,2026-12,Cardiology,89,0,3,4100,,0.3576810386596138,Medium,Check whether follow-up is overdue.
-PT-17577,2026-12,Pediatrics,50,1,1,2600,,0.3536101682734463,Medium,Confirm the next visit and reminder preference.
-PT-17635,2026-12,General care,78,1,5,3000,,0.3530112872833285,Medium,Check whether follow-up is overdue.
-PT-17361,2026-12,Cardiology,22,3,4,4200,,0.3512134729960408,Medium,Review missed visits and offer a new slot.
-PT-17278,2026-12,Orthopedics,81,0,2,1800,,0.3510557250742244,Medium,Check whether follow-up is overdue.
-PT-17473,2026-12,General care,88,0,3,3600,,0.35090645622033945,Medium,Check whether follow-up is overdue.
-PT-17663,2026-12,General care,88,0,3,2700,,0.35090645622033945,Medium,Check whether follow-up is overdue.
-PT-17677,2026-12,Pediatrics,14,3,3,4100,,0.34464367863623435,Medium,Review missed visits and offer a new slot.
-PT-17335,2026-12,Cardiology,87,0,3,1100,,0.34419142909093753,Medium,Check whether follow-up is overdue.
-PT-17437,2026-12,Neurology,49,3,8,1600,,0.34390403154205884,Medium,Review missed visits and offer a new slot.
-PT-17331,2026-12,Orthopedics,66,2,7,4200,,0.3416774025939052,Medium,Review missed visits and offer a new slot.
-PT-17590,2026-12,Cardiology,48,1,1,4100,,0.34019277386259184,Medium,Confirm the next visit and reminder preference.
-PT-17564,2026-12,Neurology,55,1,2,1900,,0.3400457036250988,Medium,Confirm the next visit and reminder preference.
-PT-17532,2026-12,Neurology,72,0,1,600,,0.3378311926763128,Medium,Check whether follow-up is overdue.
-PT-17270,2026-12,Cardiology,79,0,2,1100,,0.33768462087174733,Medium,Check whether follow-up is overdue.
-PT-17548,2026-12,Cardiology,44,2,4,2700,,0.3354859371106348,Medium,Review missed visits and offer a new slot.
-PT-17423,2026-12,Neurology,61,3,10,2400,,0.33037652739212303,Medium,Review missed visits and offer a new slot.
-PT-17600,2026-12,Orthopedics,22,2,1,800,,0.3293505365087931,Medium,Review missed visits and offer a new slot.
-PT-17712,2026-12,General care,77,0,2,3100,,0.32456808246674346,Medium,Check whether follow-up is overdue.
-PT-17537,2026-12,General care,42,2,4,3000,,0.32241322752742213,Medium,Review missed visits and offer a new slot.
-PT-17720,2026-12,Pediatrics,63,2,7,2300,,0.3219839131531225,Medium,Review missed visits and offer a new slot.
-PT-17308,2026-12,Neurology,76,0,2,4100,,0.3181100620104611,Medium,Check whether follow-up is overdue.
-PT-17483,2026-12,Cardiology,76,0,2,1300,,0.3181100620104611,Medium,Check whether follow-up is overdue.
-PT-17724,2026-12,Neurology,68,0,1,3800,,0.3118618441919823,Medium,Check whether follow-up is overdue.
-PT-17545,2026-12,General care,82,0,3,1600,,0.31158066130884643,Medium,Check whether follow-up is overdue.
-PT-17662,2026-12,Cardiology,82,0,3,1400,,0.31158066130884643,Medium,Check whether follow-up is overdue.
-PT-17341,2026-12,Cardiology,82,2,10,3600,,0.3087727957455953,Medium,Review missed visits and offer a new slot.
-PT-17514,2026-12,Pediatrics,64,1,4,4400,,0.3073643880687876,Medium,Check whether follow-up is overdue.
-PT-17541,2026-12,Pediatrics,85,1,7,1900,,0.30694603478641486,Medium,Check whether follow-up is overdue.
-PT-17608,2026-12,General care,15,3,4,3100,,0.30555014505373257,Medium,Review missed visits and offer a new slot.
-PT-17339,2026-12,Pediatrics,74,0,2,500,,0.305403252320032,Medium,Check whether follow-up is overdue.
-PT-17591,2026-12,Orthopedics,74,0,2,1400,,0.305403252320032,Medium,Check whether follow-up is overdue.
-PT-17489,2026-12,Cardiology,39,2,4,1200,,0.3033184962413884,Medium,Review missed visits and offer a new slot.
-PT-17708,2026-12,Orthopedics,77,1,6,1000,,0.30082036028680875,Medium,Check whether follow-up is overdue.
-PT-17508,2026-12,Pediatrics,35,3,7,3300,,0.2988907321128143,Low,Review missed visits and offer a new slot.
-PT-17281,2026-12,Pediatrics,87,0,4,900,,0.2988829611055447,Low,Check whether follow-up is overdue.
-PT-17476,2026-12,General care,42,3,8,1200,,0.29875343258424525,Low,Review missed visits and offer a new slot.
-PT-17535,2026-12,Cardiology,59,2,7,1500,,0.2966869421193177,Low,Review missed visits and offer a new slot.
-PT-17289,2026-12,Pediatrics,62,1,4,2000,,0.2949011781331608,Low,Check whether follow-up is overdue.
-PT-17238,2026-12,Pediatrics,86,0,4,2600,,0.29271452284107113,Low,Check whether follow-up is overdue.
-PT-17276,2026-12,Neurology,12,3,4,2600,,0.2870310600960902,Low,Review missed visits and offer a new slot.
-PT-17484,2026-12,Orthopedics,71,0,2,2700,,0.28688939238889616,Low,Check whether follow-up is overdue.
-PT-17620,2026-12,General care,85,0,4,4300,,0.28662134710205206,Low,Check whether follow-up is overdue.
-PT-17582,2026-12,Neurology,40,3,8,3000,,0.2864949610699457,Low,Review missed visits and offer a new slot.
-PT-17666,2026-12,Pediatrics,67,1,5,1400,,0.2826041715030237,Low,Check whether follow-up is overdue.
-PT-17646,2026-12,Orthopedics,52,1,3,4400,,0.276901471379675,Low,Confirm the next visit and reminder preference.
-PT-17461,2026-12,Orthopedics,66,1,5,2000,,0.2766391378238605,Low,Check whether follow-up is overdue.
-PT-17353,2026-12,Cardiology,62,0,1,2700,,0.2750575169771115,Low,Check whether follow-up is overdue.
-PT-17333,2026-12,Pediatrics,51,1,3,1800,,0.2710113348207444,Low,Confirm the next visit and reminder preference.
-PT-17652,2026-12,Cardiology,61,0,1,1700,,0.2691920021857517,Low,Check whether follow-up is overdue.
-PT-17647,2026-12,General care,82,0,4,3500,,0.26880544149929597,Low,Check whether follow-up is overdue.
-PT-17539,2026-12,Orthopedics,57,1,4,2800,,0.26507286448041845,Low,Confirm the next visit and reminder preference.
-PT-17355,2026-12,Cardiology,71,1,6,4300,,0.2648176331828021,Low,Check whether follow-up is overdue.
-PT-17551,2026-12,Orthopedics,81,0,4,1900,,0.2630248775704605,Low,Check whether follow-up is overdue.
-PT-17554,2026-12,Cardiology,50,3,10,2000,,0.26265117190830484,Low,Review missed visits and offer a new slot.
-PT-17372,2026-12,Neurology,35,1,1,4100,,0.25972188600422924,Low,Confirm the next visit and reminder preference.
-PT-17559,2026-12,General care,35,1,1,2200,,0.25972188600422924,Low,Confirm the next visit and reminder preference.
-PT-17466,2026-12,Pediatrics,84,1,8,2300,,0.2588409375921332,Low,Check whether follow-up is overdue.
-PT-17685,2026-12,General care,66,0,2,600,,0.25757541516630716,Low,Check whether follow-up is overdue.
-PT-17654,2026-12,General care,80,0,4,2100,,0.2573248752883782,Low,Check whether follow-up is overdue.
-PT-17248,2026-12,Orthopedics,42,3,9,900,,0.25708157728876657,Low,Review missed visits and offer a new slot.
-PT-17299,2026-12,General care,62,1,5,4300,,0.2535723560947023,Low,Check whether follow-up is overdue.
-PT-17459,2026-12,Cardiology,58,0,1,3100,,0.2520766571023904,Low,Confirm the next visit and reminder preference.
-PT-17524,2026-12,Pediatrics,65,0,2,800,,0.25195313425698473,Low,Check whether follow-up is overdue.
-PT-17713,2026-12,Pediatrics,65,0,2,1500,,0.25195313425698473,Low,Check whether follow-up is overdue.
-PT-17253,2026-12,General care,72,0,3,2800,,0.25182965156000836,Low,Check whether follow-up is overdue.
-PT-17256,2026-12,Orthopedics,40,1,2,3200,,0.248375076251114,Low,Confirm the next visit and reminder preference.
-PT-17474,2026-12,Orthopedics,57,0,1,3600,,0.2465345450672186,Low,Confirm the next visit and reminder preference.
-PT-17587,2026-12,Pediatrics,78,0,4,800,,0.2461695608938793,Low,Check whether follow-up is overdue.
-PT-17370,2026-12,Orthopedics,85,0,5,4000,,0.24604798039846998,Low,Check whether follow-up is overdue.
-PT-17642,2026-12,Cardiology,40,3,9,4200,,0.24593331746215494,Low,Review missed visits and offer a new slot.
-PT-17626,2026-12,Orthopedics,50,2,7,2100,,0.24422593539481802,Low,Review missed visits and offer a new slot.
-PT-17415,2026-12,Orthopedics,39,1,2,3900,,0.24288791762818618,Low,Confirm the next visit and reminder preference.
-PT-17408,2026-12,General care,56,0,1,3600,,0.24107500619275987,Low,Confirm the next visit and reminder preference.
-PT-17745,2026-12,Neurology,77,0,4,1800,,0.24071552242203081,Low,Check whether follow-up is overdue.
-PT-17462,2026-12,Cardiology,84,0,5,3800,,0.24059577588749162,Low,Check whether follow-up is overdue.
-PT-17365,2026-12,Cardiology,31,1,1,1500,,0.23760236296582163,Low,Confirm the next visit and reminder preference.
-PT-17411,2026-12,Cardiology,80,1,8,2700,,0.23677244473866937,Low,Check whether follow-up is overdue.
-PT-17338,2026-12,General care,87,1,9,3600,,0.23665404836140655,Low,Check whether follow-up is overdue.
-PT-17477,2026-12,Neurology,55,0,1,4200,,0.23569854896310277,Low,Confirm the next visit and reminder preference.
-PT-17347,2026-12,General care,34,2,5,3100,,0.2336945853133823,Low,Review missed visits and offer a new slot.
-PT-17323,2026-12,General care,69,2,10,1700,,0.23310835330639126,Low,Review missed visits and offer a new slot.
-PT-17703,2026-12,Cardiology,72,1,7,1000,,0.23157926505823734,Low,Check whether follow-up is overdue.
-PT-17237,2026-12,Pediatrics,61,0,2,4000,,0.23028942147266715,Low,Check whether follow-up is overdue.
-PT-17499,2026-12,Pediatrics,68,0,3,3300,,0.23017328922987873,Low,Check whether follow-up is overdue.
-PT-17348,2026-12,Neurology,75,0,4,3400,,0.23005719804710356,Low,Check whether follow-up is overdue.
-PT-17392,2026-12,Cardiology,33,2,5,3500,,0.22843318294308732,Low,Review missed visits and offer a new slot.
-PT-17684,2026-12,Cardiology,43,1,3,1100,,0.22681075147678303,Low,Confirm the next visit and reminder preference.
-PT-17597,2026-12,General care,71,1,7,500,,0.22635141974440157,Low,Check whether follow-up is overdue.
-PT-17734,2026-12,Pediatrics,22,3,7,4000,,0.2248601221287855,Low,Review missed visits and offer a new slot.
-PT-17543,2026-12,General care,74,0,4,2300,,0.22485365858807557,Low,Check whether follow-up is overdue.
-PT-17451,2026-12,Neurology,11,2,2,2400,,0.22359681288686298,Low,Review missed visits and offer a new slot.
-PT-17389,2026-12,Orthopedics,49,1,4,3900,,0.22154646901488828,Low,Confirm the next visit and reminder preference.
-PT-17748,2026-12,Pediatrics,66,0,3,1500,,0.21984659528623238,Low,Check whether follow-up is overdue.
-PT-17427,2026-12,General care,87,0,6,2200,,0.21950961081822376,Low,Check whether follow-up is overdue.
-PT-17518,2026-12,Orthopedics,27,1,1,2900,,0.21681493186365006,Low,Confirm the next visit and reminder preference.
-PT-17730,2026-12,Neurology,72,0,4,1500,,0.21469906736644967,Low,Check whether follow-up is overdue.
-PT-17274,2026-12,Neurology,47,1,4,2100,,0.21150048138711594,Low,Confirm the next visit and reminder preference.
-PT-17498,2026-12,General care,47,1,4,1900,,0.21150048138711594,Low,Confirm the next visit and reminder preference.
-PT-17419,2026-12,Cardiology,54,1,5,800,,0.2113912219859415,Low,Confirm the next visit and reminder preference.
-PT-17534,2026-12,Orthopedics,82,1,9,4000,,0.21095459756597698,Low,Check whether follow-up is overdue.
-PT-17428,2026-12,Pediatrics,64,0,3,3000,,0.2098569086509596,Low,Check whether follow-up is overdue.
-PT-17604,2026-12,General care,64,0,3,900,,0.2098569086509596,Low,Check whether follow-up is overdue.
-PT-17715,2026-12,Cardiology,64,0,3,1300,,0.2098569086509596,Low,Check whether follow-up is overdue.
-PT-17523,2026-12,Neurology,40,3,10,1000,,0.20942875155328805,Low,Review missed visits and offer a new slot.
-PT-17418,2026-12,Orthopedics,8,2,2,2100,,0.2085531432766966,Low,Review missed visits and offer a new slot.
-PT-17390,2026-12,Cardiology,84,0,6,3200,,0.20466843959379227,Low,Check whether follow-up is overdue.
-PT-17262,2026-12,Pediatrics,7,2,2,2900,,0.20370730634691953,Low,Review missed visits and offer a new slot.
-PT-17711,2026-12,Neurology,45,1,4,500,,0.20179194324905392,Low,Confirm the next visit and reminder preference.
-PT-17300,2026-12,Cardiology,66,1,7,3600,,0.20147548628598164,Low,Check whether follow-up is overdue.
-PT-17337,2026-12,Neurology,10,3,6,3100,,0.2002105977080116,Low,Review missed visits and offer a new slot.
-PT-17505,2026-12,General care,10,3,6,1000,,0.2002105977080116,Low,Review missed visits and offer a new slot.
-PT-17318,2026-12,General care,62,0,3,4400,,0.20020465970687384,Low,Check whether follow-up is overdue.
-PT-17575,2026-12,Orthopedics,90,0,7,4000,,0.19978528735795203,Low,Check whether follow-up is overdue.
-PT-17616,2026-12,Pediatrics,13,2,3,2400,,0.19884135251275614,Low,Review missed visits and offer a new slot.
-PT-17557,2026-12,Cardiology,27,2,5,2200,,0.1986326575706811,Low,Review missed visits and offer a new slot.
-PT-17434,2026-12,Orthopedics,23,1,1,4100,,0.19737533021479797,Low,Confirm the next visit and reminder preference.
-PT-17463,2026-12,General care,23,1,1,3500,,0.19737533021479797,Low,Confirm the next visit and reminder preference.
-PT-17683,2026-12,Orthopedics,23,1,1,2100,,0.19737533021479797,Low,Confirm the next visit and reminder preference.
-PT-17705,2026-12,Neurology,37,1,3,1300,,0.19716779527175632,Low,Confirm the next visit and reminder preference.
-PT-17497,2026-12,Pediatrics,44,1,4,1300,,0.1970640895518296,Low,Confirm the next visit and reminder preference.
-PT-17516,2026-12,Cardiology,65,1,7,2500,,0.19675321937142892,Low,Check whether follow-up is overdue.
-PT-17357,2026-12,Orthopedics,23,3,8,3800,,0.19530466758559487,Low,Review missed visits and offer a new slot.
-PT-17697,2026-12,Orthopedics,30,3,9,3900,,0.1952017035585835,Low,Review missed visits and offer a new slot.
-PT-17565,2026-12,Pediatrics,82,0,6,1100,,0.19519587785826234,Low,Check whether follow-up is overdue.
-PT-17558,2026-12,Pediatrics,89,0,7,3800,,0.1950929572798676,Low,Check whether follow-up is overdue.
-PT-17696,2026-12,Pediatrics,89,0,7,4200,,0.1950929572798676,Low,Check whether follow-up is overdue.
-PT-17374,2026-12,Neurology,61,2,10,800,,0.19344911700904346,Low,Review missed visits and offer a new slot.
-PT-17410,2026-12,General care,50,1,5,800,,0.19231849662634296,Low,Confirm the next visit and reminder preference.
-PT-17674,2026-12,Orthopedics,46,0,1,2800,,0.1910916066894094,Low,Confirm the next visit and reminder preference.
-PT-17581,2026-12,Pediatrics,81,0,6,2100,,0.1905856662751886,Low,Check whether follow-up is overdue.
-PT-17501,2026-12,Orthopedics,36,3,10,2600,,0.19049031954953224,Low,Review missed visits and offer a new slot.
-PT-17371,2026-12,Neurology,88,0,7,4000,,0.1904846011779903,Low,Check whether follow-up is overdue.
-PT-17265,2026-12,Orthopedics,11,2,3,1300,,0.18957419934669187,Low,Review missed visits and offer a new slot.
-PT-17657,2026-12,Cardiology,11,2,3,3400,,0.18957419934669187,Low,Review missed visits and offer a new slot.
-PT-17607,2026-12,General care,18,2,4,700,,0.18947354506040584,Low,Review missed visits and offer a new slot.
-PT-17394,2026-12,Cardiology,42,1,4,900,,0.1878603444596245,Low,Confirm the next visit and reminder preference.
-PT-17420,2026-12,Cardiology,63,1,7,1900,,0.18756060172126493,Low,Check whether follow-up is overdue.
-PT-17701,2026-12,Neurology,45,0,1,2000,,0.18655586126881946,Low,Confirm the next visit and reminder preference.
-PT-17594,2026-12,Cardiology,7,3,6,1600,,0.18636268427830655,Low,Review missed visits and offer a new slot.
-PT-17512,2026-12,Pediatrics,35,3,10,1200,,0.18596556514450266,Low,Review missed visits and offer a new slot.
-PT-17345,2026-12,Orthopedics,44,0,1,4000,,0.1821035394120471,Low,Confirm the next visit and reminder preference.
-PT-17525,2026-12,Orthopedics,65,0,4,2900,,0.18181092572046068,Low,Check whether follow-up is overdue.
-PT-17550,2026-12,Orthopedics,72,0,5,3800,,0.18171346912636943,Low,Check whether follow-up is overdue.
-PT-17425,2026-12,Cardiology,79,0,6,2200,,0.18161605317633356,Low,Check whether follow-up is overdue.
-PT-17655,2026-12,Cardiology,86,0,7,1800,,0.18151867786583434,Low,Check whether follow-up is overdue.
-PT-17622,2026-12,General care,9,2,3,3900,,0.18064156548912758,Low,Review missed visits and offer a new slot.
-PT-17737,2026-12,Cardiology,54,1,6,1800,,0.178798120539926,Low,Confirm the next visit and reminder preference.
-PT-17396,2026-12,General care,57,0,3,1000,,0.17754280793187258,Low,Confirm the next visit and reminder preference.
-PT-17544,2026-12,Neurology,18,1,1,3300,,0.17496367935727408,Low,Confirm the next visit and reminder preference.
-PT-17271,2026-12,Pediatrics,56,0,3,4100,,0.17325977436707107,Low,Confirm the next visit and reminder preference.
-PT-17405,2026-12,General care,63,0,4,2500,,0.17316593135125136,Low,Check whether follow-up is overdue.
-PT-17618,2026-12,Orthopedics,24,1,2,2300,,0.17063719326739554,Low,Confirm the next visit and reminder preference.
-PT-17313,2026-12,Cardiology,41,0,1,1000,,0.16924301109943363,Low,Confirm the next visit and reminder preference.
-PT-17445,2026-12,Neurology,48,0,2,1100,,0.16915089856182497,Low,Confirm the next visit and reminder preference.
-PT-17699,2026-12,Cardiology,48,0,2,1000,,0.16915089856182497,Low,Confirm the next visit and reminder preference.
-PT-17573,2026-12,Neurology,90,0,8,3900,,0.1685990616743907,Low,Check whether follow-up is overdue.
-PT-17486,2026-12,Pediatrics,41,2,8,1200,,0.1674059269409836,Low,Review missed visits and offer a new slot.
-PT-17596,2026-12,General care,55,2,10,600,,0.16722333863865926,Low,Review missed visits and offer a new slot.
-PT-17458,2026-12,Cardiology,23,1,2,3500,,0.16648702804541235,Low,Confirm the next visit and reminder preference.
-PT-17480,2026-12,Pediatrics,44,1,5,2500,,0.1662144082627525,Low,Confirm the next visit and reminder preference.
-PT-17491,2026-12,Cardiology,79,1,10,4400,,0.16576083639414207,Low,Check whether follow-up is overdue.
-PT-17251,2026-12,Neurology,40,0,1,900,,0.16512000361042117,Low,Confirm the next visit and reminder preference.
-PT-17719,2026-12,Pediatrics,61,0,4,1400,,0.16484917958939185,Low,Check whether follow-up is overdue.
-PT-17495,2026-12,General care,12,2,4,1500,,0.16367735754020848,Low,Review missed visits and offer a new slot.
-PT-17342,2026-12,Pediatrics,40,2,8,600,,0.16331887529136682,Low,Review missed visits and offer a new slot.
-PT-17623,2026-12,General care,47,2,9,1200,,0.16322935352015694,Low,Review missed visits and offer a new slot.
-PT-17413,2026-12,Orthopedics,43,1,5,1200,,0.16215078103526273,Low,Confirm the next visit and reminder preference.
-PT-17387,2026-12,Neurology,71,1,9,700,,0.1617949954298487,Low,Check whether follow-up is overdue.
-PT-17528,2026-12,Neurology,8,3,7,2700,,0.16081749670242637,Low,Review missed visits and offer a new slot.
-PT-17291,2026-12,Neurology,81,0,7,900,,0.1605473745368922,Low,Check whether follow-up is overdue.
-PT-17721,2026-12,Neurology,49,1,6,2600,,0.15808042399446304,Low,Confirm the next visit and reminder preference.
-PT-17700,2026-12,Cardiology,77,1,10,1500,,0.1577318880852351,Low,Check whether follow-up is overdue.
-PT-17287,2026-12,Orthopedics,28,3,10,1900,,0.15660117214289093,Low,Review missed visits and offer a new slot.
-PT-17661,2026-12,Orthopedics,24,2,6,3500,,0.15555825475013726,Low,Review missed visits and offer a new slot.
-PT-17240,2026-12,Pediatrics,20,1,2,3700,,0.15452101037352567,Low,Confirm the next visit and reminder preference.
-PT-17456,2026-12,Pediatrics,62,1,8,600,,0.15400805489189917,Low,Check whether follow-up is overdue.
-PT-17288,2026-12,Neurology,16,2,5,1200,,0.15179209712984862,Low,Review missed visits and offer a new slot.
-PT-17726,2026-12,Pediatrics,44,2,9,2200,,0.15145493161119622,Low,Review missed visits and offer a new slot.
-PT-17694,2026-12,Cardiology,51,2,10,3600,,0.15137073642307275,Low,Review missed visits and offer a new slot.
-PT-17750,2026-12,Orthopedics,61,1,8,4400,,0.15018909532781577,Low,Check whether follow-up is overdue.
-PT-17441,2026-12,General care,5,3,7,900,,0.14918603414416157,Low,Review missed visits and offer a new slot.
-PT-17360,2026-12,Cardiology,71,0,6,1100,,0.14901505871855317,Low,Check whether follow-up is overdue.
-PT-17380,2026-12,Pediatrics,71,0,6,1500,,0.14901505871855317,Low,Check whether follow-up is overdue.
-PT-17402,2026-12,Orthopedics,71,0,6,1400,,0.14901505871855317,Low,Check whether follow-up is overdue.
-PT-17440,2026-12,Pediatrics,46,1,6,2600,,0.1466123398672363,Low,Confirm the next visit and reminder preference.
-PT-17665,2026-12,General care,60,1,8,1200,,0.14644844178965202,Low,Check whether follow-up is overdue.
-PT-17566,2026-12,Pediatrics,67,1,9,2900,,0.14636654968572627,Low,Check whether follow-up is overdue.
-PT-17658,2026-12,Orthopedics,35,0,1,1100,,0.14570600685450968,Low,Confirm the next visit and reminder preference.
-PT-17714,2026-12,Pediatrics,35,0,1,3000,,0.14570600685450968,Low,Confirm the next visit and reminder preference.
-PT-17500,2026-12,Neurology,42,0,2,2600,,0.14562445908025745,Low,Confirm the next visit and reminder preference.
-PT-17702,2026-12,Cardiology,56,0,4,4300,,0.14546147711661023,Low,Confirm the next visit and reminder preference.
-PT-17468,2026-12,Neurology,84,0,8,2800,,0.1451359672798734,Low,Check whether follow-up is overdue.
-PT-17722,2026-12,General care,10,1,1,4000,,0.14334765552838813,Low,Confirm the next visit and reminder preference.
-PT-17562,2026-12,Neurology,34,0,1,1100,,0.14205834530659564,Low,Confirm the next visit and reminder preference.
-PT-17521,2026-12,Orthopedics,83,0,8,1100,,0.14150021263000703,Low,Check whether follow-up is overdue.
-PT-17643,2026-12,Cardiology,30,1,4,700,,0.1395132102416941,Low,Confirm the next visit and reminder preference.
-PT-17286,2026-12,Cardiology,47,0,3,900,,0.13833091030273104,Low,Confirm the next visit and reminder preference.
-PT-17749,2026-12,Orthopedics,9,3,8,600,,0.1381791871522479,Low,Review missed visits and offer a new slot.
-PT-17243,2026-12,Cardiology,75,0,7,3900,,0.13801877986770084,Low,Check whether follow-up is overdue.
-PT-17752,2026-12,Neurology,82,0,8,2000,,0.1379408397416846,Low,Check whether follow-up is overdue.
-PT-17368,2026-12,Cardiology,57,1,8,4200,,0.1356882103760939,Low,Confirm the next visit and reminder preference.
-PT-17324,2026-12,Neurology,53,0,4,2900,,0.13476231322190513,Low,Confirm the next visit and reminder preference.
-PT-17490,2026-12,Pediatrics,74,0,7,1600,,0.1345332573542698,Low,Check whether follow-up is overdue.
-PT-17472,2026-12,Cardiology,18,2,6,4100,,0.13361831584104572,Low,Review missed visits and offer a new slot.
-PT-17325,2026-12,Cardiology,42,1,6,2300,,0.13240298892071506,Low,Confirm the next visit and reminder preference.
-PT-17589,2026-12,Cardiology,52,0,4,3000,,0.1313464981023337,Low,Confirm the next visit and reminder preference.
-PT-17519,2026-12,General care,59,0,5,700,,0.13127175204483743,Low,Confirm the next visit and reminder preference.
-PT-17424,2026-12,General care,21,3,10,3500,,0.13112659322587178,Low,Review missed visits and offer a new slot.
-PT-17285,2026-12,Neurology,20,1,3,4000,,0.12925915402947719,Low,Confirm the next visit and reminder preference.
-PT-17416,2026-12,Orthopedics,30,0,1,2200,,0.12822404151220165,Low,Confirm the next visit and reminder preference.
-PT-17430,2026-12,Pediatrics,30,0,1,2300,,0.12822404151220165,Low,Confirm the next visit and reminder preference.
-PT-17609,2026-12,Neurology,37,0,2,1300,,0.1281508102232159,Low,Confirm the next visit and reminder preference.
-PT-17443,2026-12,General care,51,0,4,2900,,0.1280044546726549,Low,Confirm the next visit and reminder preference.
-PT-17349,2026-12,Cardiology,58,0,5,800,,0.1279313303903438,Low,Confirm the next visit and reminder preference.
-PT-17641,2026-12,General care,12,1,2,2300,,0.12603468193028391,Low,Confirm the next visit and reminder preference.
-PT-17603,2026-12,Pediatrics,26,1,4,4400,,0.1258903941548458,Low,Confirm the next visit and reminder preference.
-PT-17479,2026-12,Orthopedics,29,0,1,4000,,0.12495001911828969,Low,Confirm the next visit and reminder preference.
-PT-17572,2026-12,Pediatrics,57,0,5,3100,,0.12466371319171345,Low,Confirm the next visit and reminder preference.
-PT-17621,2026-12,Cardiology,64,0,6,1700,,0.12459222467156915,Low,Check whether follow-up is overdue.
-PT-17629,2026-12,Neurology,19,3,10,2000,,0.1245248140574476,Low,Review missed visits and offer a new slot.
-PT-17326,2026-12,General care,35,0,2,500,,0.12167787061605459,Low,Confirm the next visit and reminder preference.
-PT-17284,2026-12,Orthopedics,56,0,5,700,,0.12146793225626126,Low,Confirm the next visit and reminder preference.
-PT-17686,2026-12,Orthopedics,56,0,5,3900,,0.12146793225626126,Low,Confirm the next visit and reminder preference.
-PT-17455,2026-12,Neurology,63,0,6,700,,0.12139802219801593,Low,Check whether follow-up is overdue.
-PT-17560,2026-12,Neurology,84,0,9,3500,,0.12118850005709347,Low,Check whether follow-up is overdue.
-PT-17307,2026-12,General care,24,1,4,2000,,0.119515977507586,Low,Confirm the next visit and reminder preference.
-PT-17610,2026-12,Pediatrics,27,0,1,3400,,0.11861675659962131,Low,Confirm the next visit and reminder preference.
-PT-17688,2026-12,Neurology,27,0,1,3700,,0.11861675659962131,Low,Confirm the next visit and reminder preference.
-PT-17502,2026-12,Cardiology,48,0,4,3400,,0.11841138773753139,Low,Confirm the next visit and reminder preference.
-PT-17336,2026-12,Pediatrics,62,0,6,4000,,0.11827464622637465,Low,Check whether follow-up is overdue.
-PT-17352,2026-12,Cardiology,44,1,7,2000,,0.11623251751234899,Low,Confirm the next visit and reminder preference.
-PT-17743,2026-12,Neurology,47,0,4,4300,,0.11535476430290166,Low,Confirm the next visit and reminder preference.
-PT-17399,2026-12,Cardiology,54,0,5,2900,,0.11528791092639785,Low,Confirm the next visit and reminder preference.
-PT-17409,2026-12,General care,12,2,6,2200,,0.11435374341911343,Low,Review missed visits and offer a new slot.
-PT-17259,2026-12,Orthopedics,22,1,4,700,,0.11342244582499485,Low,Confirm the next visit and reminder preference.
-PT-17644,2026-12,Neurology,46,0,4,2200,,0.11236698642556349,Low,Confirm the next visit and reminder preference.
-PT-17373,2026-12,General care,60,0,6,2400,,0.11223633634733385,Low,Check whether follow-up is overdue.
-PT-17669,2026-12,Neurology,42,1,7,3900,,0.11028542460202287,Low,Confirm the next visit and reminder preference.
-PT-17552,2026-12,Neurology,73,0,8,2300,,0.10919180465419763,Low,Check whether follow-up is overdue.
-PT-17509,2026-12,Cardiology,34,1,6,4000,,0.10747584582795125,Low,Confirm the next visit and reminder preference.
-PT-17741,2026-12,General care,55,1,9,3300,,0.10728741797137548,Low,Confirm the next visit and reminder preference.
-PT-17378,2026-12,Neurology,30,0,2,1400,,0.10671869164585182,Low,Confirm the next visit and reminder preference.
-PT-17364,2026-12,Orthopedics,37,0,3,1600,,0.10665623984741819,Low,Confirm the next visit and reminder preference.
-PT-17531,2026-12,Orthopedics,37,0,3,600,,0.10665623984741819,Low,Confirm the next visit and reminder preference.
-PT-17320,2026-12,Orthopedics,44,0,4,4400,,0.10659382023471742,Low,Confirm the next visit and reminder preference.
-PT-17731,2026-12,Orthopedics,51,0,5,3500,,0.10653143279626567,Low,Confirm the next visit and reminder preference.
-PT-17258,2026-12,Orthopedics,72,0,8,1400,,0.10634446341153524,Low,Check whether follow-up is overdue.
-PT-17369,2026-12,Pediatrics,61,1,10,2100,,0.10442261495506673,Low,Check whether follow-up is overdue.
-PT-17460,2026-12,General care,57,0,6,2100,,0.10368447163764276,Low,Confirm the next visit and reminder preference.
-PT-17312,2026-12,Neurology,29,2,9,2800,,0.10271254929600157,Low,Review missed visits and offer a new slot.
-PT-17447,2026-12,Neurology,11,1,3,3800,,0.10210520704061082,Low,Confirm the next visit and reminder preference.
-PT-17429,2026-12,Neurology,35,0,3,2300,,0.10114304648222071,Low,Confirm the next visit and reminder preference.
-PT-17645,2026-12,General care,52,1,9,3200,,0.09907055596457816,Low,Confirm the next visit and reminder preference.
-PT-17304,2026-12,General care,59,1,10,2700,,0.09901208376713017,Low,Confirm the next visit and reminder preference.
-PT-17526,2026-12,General care,55,0,6,1400,,0.09830798816762619,Low,Confirm the next visit and reminder preference.
-PT-17260,2026-12,Orthopedics,16,1,4,2000,,0.09674449399432752,Low,Confirm the next visit and reminder preference.
-PT-17630,2026-12,General care,37,1,7,1800,,0.09657284471738034,Low,Confirm the next visit and reminder preference.
-PT-17266,2026-12,General care,51,1,9,4000,,0.09645856302214668,Low,Confirm the next visit and reminder preference.
-PT-17717,2026-12,Orthopedics,75,0,9,2400,,0.09554395009974719,Low,Check whether follow-up is overdue.
-PT-17452,2026-12,Pediatrics,82,0,10,1400,,0.09548733872625746,Low,Check whether follow-up is overdue.
-PT-17668,2026-12,Pediatrics,82,0,10,3200,,0.09548733872625746,Low,Check whether follow-up is overdue.
-PT-17613,2026-12,General care,12,2,7,1100,,0.09492138583015106,Low,Review missed visits and offer a new slot.
-PT-17704,2026-12,Orthopedics,36,1,7,3500,,0.09401983163488038,Low,Confirm the next visit and reminder preference.
-PT-17446,2026-12,Cardiology,18,0,1,4000,,0.09345853598221611,Low,Confirm the next visit and reminder preference.
-PT-17290,2026-12,General care,25,0,2,1700,,0.0934030326465478,Low,Confirm the next visit and reminder preference.
-PT-17407,2026-12,General care,32,0,3,3100,,0.09334755887913054,Low,Confirm the next visit and reminder preference.
-PT-17567,2026-12,General care,17,0,1,2900,,0.09097956213008548,Low,Confirm the next visit and reminder preference.
-PT-17664,2026-12,Neurology,31,0,3,1700,,0.09087123360822055,Low,Confirm the next visit and reminder preference.
-PT-17454,2026-12,Neurology,38,0,4,1600,,0.09081711289324368,Low,Confirm the next visit and reminder preference.
-PT-17241,2026-12,Neurology,45,0,5,2800,,0.09076302119327312,Low,Confirm the next visit and reminder preference.
-PT-17346,2026-12,Neurology,45,0,5,500,,0.09076302119327312,Low,Confirm the next visit and reminder preference.
-PT-17393,2026-12,Cardiology,16,0,1,900,,0.0885599191525943,Low,Confirm the next visit and reminder preference.
-PT-17530,2026-12,Neurology,30,0,3,3900,,0.08845419133077681,Low,Confirm the next visit and reminder preference.
-PT-17395,2026-12,Neurology,65,0,8,2500,,0.0881903702713392,Low,Check whether follow-up is overdue.
-PT-17568,2026-12,Neurology,79,0,10,500,,0.08808504099968456,Low,Check whether follow-up is overdue.
-PT-17263,2026-12,Neurology,15,0,1,500,,0.08619852550563498,Low,Confirm the next visit and reminder preference.
-PT-17277,2026-12,Neurology,15,0,1,2000,,0.08619852550563498,Low,Confirm the next visit and reminder preference.
-PT-17475,2026-12,Neurology,71,0,9,4300,,0.08578649654233796,Low,Check whether follow-up is overdue.
-PT-17602,2026-12,General care,18,1,5,3900,,0.08450483877344307,Low,Confirm the next visit and reminder preference.
-PT-17673,2026-12,General care,7,2,7,700,,0.08294104323012062,Low,Review missed visits and offer a new slot.
-PT-17517,2026-12,Neurology,52,1,10,1600,,0.08199485583480914,Low,Confirm the next visit and reminder preference.
-PT-17332,2026-12,General care,20,0,2,3600,,0.08159704952032887,Low,Confirm the next visit and reminder preference.
-PT-17675,2026-12,General care,48,0,6,800,,0.08140084022504816,Low,Confirm the next visit and reminder preference.
-PT-17244,2026-12,Orthopedics,55,0,7,2100,,0.08135185513182296,Low,Confirm the next visit and reminder preference.
-PT-17264,2026-12,Neurology,37,1,8,4100,,0.07988947291674943,Low,Confirm the next visit and reminder preference.
-PT-17632,2026-12,Neurology,26,0,3,3400,,0.07935725362437873,Low,Confirm the next visit and reminder preference.
-PT-17698,2026-12,Orthopedics,54,0,7,3900,,0.07916596591320707,Low,Confirm the next visit and reminder preference.
-PT-17303,2026-12,General care,75,0,10,3000,,0.07902277680470515,Low,Check whether follow-up is overdue.
-PT-17279,2026-12,Neurology,26,2,10,2500,,0.07840377203511664,Low,Review missed visits and offer a new slot.
-PT-17239,2026-12,General care,36,1,8,4100,,0.07773955210247477,Low,Confirm the next visit and reminder preference.
-PT-17527,2026-12,Pediatrics,43,1,9,1100,,0.07769258393849234,Low,Confirm the next visit and reminder preference.
-PT-17504,2026-12,Orthopedics,60,0,8,2700,,0.07698730801272216,Low,Check whether follow-up is overdue.
-PT-17631,2026-12,General care,60,0,8,1800,,0.07698730801272216,Low,Check whether follow-up is overdue.
-PT-17268,2026-12,Cardiology,38,0,5,1100,,0.0750454720507189,Low,Confirm the next visit and reminder preference.
-PT-17398,2026-12,Pediatrics,66,0,9,4400,,0.07486373257154202,Low,Check whether follow-up is overdue.
-PT-17450,2026-12,Orthopedics,17,2,9,2000,,0.07427467920857461,Low,Review missed visits and offer a new slot.
-PT-17400,2026-12,Orthopedics,30,0,4,2800,,0.0730599291917826,Low,Confirm the next visit and reminder preference.
-PT-17751,2026-12,Cardiology,65,0,9,2500,,0.0728383537754719,Low,Check whether follow-up is overdue.
-PT-17388,2026-12,Orthopedics,22,0,3,1000,,0.07112288009785533,Low,Confirm the next visit and reminder preference.
-PT-17670,2026-12,Orthopedics,36,0,5,900,,0.07103634712345709,Low,Confirm the next visit and reminder preference.
-PT-17676,2026-12,Cardiology,36,0,5,3800,,0.07103634712345709,Low,Confirm the next visit and reminder preference.
-PT-17742,2026-12,Pediatrics,11,1,5,1400,,0.06978784562081157,Low,Confirm the next visit and reminder preference.
-PT-17660,2026-12,Pediatrics,32,1,8,2700,,0.06966033571960799,Low,Confirm the next visit and reminder preference.
-PT-17269,2026-12,Pediatrics,14,0,2,1400,,0.0692333523970786,Low,Confirm the next visit and reminder preference.
-PT-17317,2026-12,General care,21,0,3,3000,,0.06919113789027606,Low,Confirm the next visit and reminder preference.
-PT-17431,2026-12,General care,21,0,3,700,,0.06919113789027606,Low,Confirm the next visit and reminder preference.
-PT-17656,2026-12,Orthopedics,17,1,6,3100,,0.06784825863977945,Low,Confirm the next visit and reminder preference.
-PT-17406,2026-12,General care,24,1,7,500,,0.06780682715737228,Low,Confirm the next visit and reminder preference.
-PT-17538,2026-12,Neurology,38,1,9,2600,,0.06772403456403132,Low,Confirm the next visit and reminder preference.
-PT-17334,2026-12,General care,55,0,8,3800,,0.06710266711970748,Low,Confirm the next visit and reminder preference.
-PT-17436,2026-12,Orthopedics,13,2,9,3100,,0.06652957948296165,Low,Review missed visits and offer a new slot.
-PT-17295,2026-12,Pediatrics,19,0,3,1400,,0.06547262858484863,Low,Confirm the next visit and reminder preference.
-PT-17611,2026-12,Orthopedics,26,0,4,1000,,0.06543254594847037,Low,Confirm the next visit and reminder preference.
-PT-17296,2026-12,Cardiology,68,0,10,2000,,0.06519252900471374,Low,Check whether follow-up is overdue.
-PT-17585,2026-12,Pediatrics,68,0,10,3200,,0.06519252900471374,Low,Check whether follow-up is overdue.
-PT-17746,2026-12,General care,36,1,9,3300,,0.06407894322998811,Low,Confirm the next visit and reminder preference.
-PT-17302,2026-12,General care,20,1,7,2200,,0.06069195445774009,Low,Confirm the next visit and reminder preference.
-PT-17275,2026-12,General care,16,0,3,3000,,0.060242141153290046,Low,Confirm the next visit and reminder preference.
-PT-17513,2026-12,Pediatrics,16,0,3,1900,,0.060242141153290046,Low,Confirm the next visit and reminder preference.
-PT-17314,2026-12,Neurology,44,0,7,1000,,0.060093922133756576,Low,Confirm the next visit and reminder preference.
-PT-17687,2026-12,Neurology,44,0,7,2300,,0.060093922133756576,Low,Confirm the next visit and reminder preference.
-PT-17744,2026-12,Cardiology,44,0,7,3100,,0.060093922133756576,Low,Confirm the next visit and reminder preference.
-PT-17693,2026-12,General care,58,0,9,2200,,0.06001994069625228,Low,Confirm the next visit and reminder preference.
-PT-17412,2026-12,Cardiology,12,1,6,3000,,0.059061925645441105,Low,Confirm the next visit and reminder preference.
-PT-17478,2026-12,Orthopedics,22,0,4,1600,,0.05855115527924405,Low,Confirm the next visit and reminder preference.
-PT-17510,2026-12,General care,39,1,10,4300,,0.05729577106097069,Low,Confirm the next visit and reminder preference.
-PT-17367,2026-12,Pediatrics,7,0,2,2400,,0.05701035310698128,Low,Confirm the next visit and reminder preference.
-PT-17471,2026-12,General care,7,0,2,3700,,0.05701035310698128,Low,Confirm the next visit and reminder preference.
-PT-17444,2026-12,General care,14,0,3,600,,0.05697513526636396,Low,Confirm the next visit and reminder preference.
-PT-17533,2026-12,Cardiology,21,0,4,2200,,0.056939937867722897,Low,Confirm the next visit and reminder preference.
-PT-17672,2026-12,Orthopedics,42,0,7,500,,0.056834468221245125,Low,Confirm the next visit and reminder preference.
-PT-17628,2026-12,Neurology,6,0,2,4400,,0.055439038862065575,Low,Confirm the next visit and reminder preference.
-PT-17358,2026-12,General care,20,0,4,2800,,0.05537045044272257,Low,Confirm the next visit and reminder preference.
-PT-17255,2026-12,Orthopedics,33,0,6,4200,,0.053775029550551794,Low,Confirm the next visit and reminder preference.
-PT-17397,2026-12,Orthopedics,11,0,3,1700,,0.05238544363363759,Low,Confirm the next visit and reminder preference.
-PT-17362,2026-12,Cardiology,39,0,7,600,,0.05225548025690088,Low,Confirm the next visit and reminder preference.
-PT-17340,2026-12,General care,53,0,9,1200,,0.052190612866860685,Low,Confirm the next visit and reminder preference.
-PT-17493,2026-12,Orthopedics,60,0,10,800,,0.05215820771214567,Low,Check whether follow-up is overdue.
-PT-17707,2026-12,Neurology,21,1,8,3300,,0.05128693445872794,Low,Confirm the next visit and reminder preference.
-PT-17344,2026-12,Neurology,10,0,3,2800,,0.05093471548247546,Low,Confirm the next visit and reminder preference.
-PT-17680,2026-12,Pediatrics,52,0,9,2400,,0.05074499130011357,Low,Confirm the next visit and reminder preference.
-PT-17636,2026-12,Neurology,9,0,3,3900,,0.04952206328534881,Low,Confirm the next visit and reminder preference.
-PT-17280,2026-12,General care,23,0,5,1400,,0.04946041194612146,Low,Confirm the next visit and reminder preference.
-PT-17246,2026-12,Orthopedics,44,0,8,1500,,0.04936807134309528,Low,Confirm the next visit and reminder preference.
-PT-17732,2026-12,Neurology,44,0,8,2300,,0.04936807134309528,Low,Confirm the next visit and reminder preference.
-PT-17649,2026-12,Cardiology,5,1,6,3500,,0.04854101885615668,Low,Confirm the next visit and reminder preference.
-PT-17492,2026-12,General care,15,0,4,1300,,0.04811658109730215,Low,Confirm the next visit and reminder preference.
-PT-17520,2026-12,Neurology,22,0,5,2600,,0.04808657717302146,Low,Confirm the next visit and reminder preference.
-PT-17457,2026-12,Neurology,36,0,7,2500,,0.04802662260982676,Low,Confirm the next visit and reminder preference.
-PT-17315,2026-12,Cardiology,43,0,8,3800,,0.04799667195223493,Low,Confirm the next visit and reminder preference.
-PT-17578,2026-12,Pediatrics,7,0,3,2300,,0.046807463955579436,Low,Confirm the next visit and reminder preference.
-PT-17356,2026-12,General care,48,0,9,1400,,0.045333329951844845,Low,Confirm the next visit and reminder preference.
-PT-17453,2026-12,General care,26,0,6,3800,,0.044151705106706546,Low,Confirm the next visit and reminder preference.
-PT-17690,2026-12,General care,40,0,8,2500,,0.04409642929364459,Low,Confirm the next visit and reminder preference.
-PT-17549,2026-12,Orthopedics,47,0,9,3900,,0.04406881614683564,Low,Confirm the next visit and reminder preference.
-PT-17612,2026-12,Cardiology,15,1,8,1400,,0.043299341909488094,Low,Confirm the next visit and reminder preference.
-PT-17252,2026-12,Cardiology,17,0,5,2100,,0.04174477086984791,Low,Confirm the next visit and reminder preference.
-PT-17678,2026-12,General care,17,0,5,1500,,0.04174477086984791,Low,Confirm the next visit and reminder preference.
-PT-17414,2026-12,Orthopedics,6,1,7,4400,,0.040936884265240586,Low,Confirm the next visit and reminder preference.
-PT-17595,2026-12,General care,37,0,8,3900,,0.04049964009583908,Low,Confirm the next visit and reminder preference.
-PT-17250,2026-12,General care,51,0,10,900,,0.04044874300993338,Low,Confirm the next visit and reminder preference.
-PT-17426,2026-12,Orthopedics,51,0,10,800,,0.04044874300993338,Low,Confirm the next visit and reminder preference.
-PT-17301,2026-12,Neurology,12,1,8,4200,,0.03976486370082191,Low,Confirm the next visit and reminder preference.
-PT-17515,2026-12,General care,28,0,7,2400,,0.038283824418250505,Low,Confirm the next visit and reminder preference.
-PT-17695,2026-12,Pediatrics,42,0,9,3900,,0.03823560104481188,Low,Confirm the next visit and reminder preference.
-PT-17506,2026-12,General care,41,0,9,1200,,0.037161362439445414,Low,Confirm the next visit and reminder preference.
-PT-17421,2026-12,General care,47,0,10,2400,,0.0360933668715521,Low,Confirm the next visit and reminder preference.
-PT-17593,2026-12,Orthopedics,18,0,6,4200,,0.03516594450314539,Low,Confirm the next visit and reminder preference.
-PT-17561,2026-12,Pediatrics,24,0,7,1800,,0.03415326188139082,Low,Confirm the next visit and reminder preference.
-PT-17467,2026-12,Orthopedics,31,0,8,800,,0.0341316528166353,Low,Confirm the next visit and reminder preference.
-PT-17316,2026-12,Pediatrics,45,0,10,4300,,0.034088474247856555,Low,Confirm the next visit and reminder preference.
-PT-17542,2026-12,Cardiology,13,1,9,2200,,0.033487159550979154,Low,Confirm the next visit and reminder preference.
-PT-17292,2026-12,Orthopedics,9,0,5,1000,,0.03323183895014534,Low,Confirm the next visit and reminder preference.
-PT-17736,2026-12,Pediatrics,30,0,8,1800,,0.033168739200080184,Low,Confirm the next visit and reminder preference.
-PT-17576,2026-12,General care,15,0,6,3300,,0.03227299023515874,Low,Confirm the next visit and reminder preference.
-PT-17267,2026-12,Pediatrics,22,0,7,2800,,0.03225253110809876,Low,Confirm the next visit and reminder preference.
-PT-17740,2026-12,Neurology,43,0,10,2000,,0.03219122892556427,Low,Confirm the next visit and reminder preference.
-PT-17298,2026-12,Cardiology,21,0,7,500,,0.03134091060259232,Low,Confirm the next visit and reminder preference.
-PT-17282,2026-12,Cardiology,35,0,9,4100,,0.03130114807615995,Low,Confirm the next visit and reminder preference.
-PT-17294,2026-12,Neurology,42,0,10,1400,,0.03128128512357312,Low,Confirm the next visit and reminder preference.
-PT-17351,2026-12,Neurology,17,1,10,600,,0.030708402732345916,Low,Confirm the next visit and reminder preference.
-PT-17571,2026-12,Orthopedics,34,0,9,2600,,0.03041557333071372,Low,Confirm the next visit and reminder preference.
-PT-17254,2026-12,Cardiology,12,0,6,3600,,0.029610723199855648,Low,Confirm the next visit and reminder preference.
-PT-17435,2026-12,Orthopedics,40,0,10,2400,,0.029535500702738825,Low,Confirm the next visit and reminder preference.
-PT-17322,2026-12,Cardiology,15,1,10,2200,,0.0289936335145511,Low,Confirm the next visit and reminder preference.
-PT-17671,2026-12,Neurology,25,0,8,2500,,0.02873495416058211,Low,Confirm the next visit and reminder preference.
-PT-17725,2026-12,General care,25,0,8,3800,,0.02873495416058211,Low,Confirm the next visit and reminder preference.
-PT-17439,2026-12,Orthopedics,32,0,9,1500,,0.02871667137811576,Low,Confirm the next visit and reminder preference.
-PT-17569,2026-12,Pediatrics,10,0,6,4300,,0.027955481022549123,Low,Confirm the next visit and reminder preference.
-PT-17381,2026-12,Neurology,24,0,8,1300,,0.027919889824952426,Low,Confirm the next visit and reminder preference.
-PT-17273,2026-12,Orthopedics,38,0,10,3100,,0.027884342640029897,Low,Confirm the next visit and reminder preference.
-PT-17377,2026-12,Pediatrics,38,0,10,3400,,0.027884342640029897,Low,Confirm the next visit and reminder preference.
-PT-17432,2026-12,General care,13,1,10,1700,,0.027371913691954033,Low,Confirm the next visit and reminder preference.
-PT-17422,2026-12,Pediatrics,9,0,6,2400,,0.02716190806262688,Low,Confirm the next visit and reminder preference.
-PT-17689,2026-12,General care,29,0,9,3200,,0.02633978763075718,Low,Confirm the next visit and reminder preference.
-PT-17438,2026-12,Cardiology,13,0,7,2100,,0.024894500123036664,Low,Confirm the next visit and reminder preference.
-PT-17718,2026-12,Pediatrics,13,0,7,1500,,0.024894500123036664,Low,Confirm the next visit and reminder preference.
-PT-17588,2026-12,Orthopedics,27,0,9,3800,,0.02486270630008613,Low,Confirm the next visit and reminder preference.
-PT-17710,2026-12,Orthopedics,34,0,10,4400,,0.02484682423073763,Low,Confirm the next visit and reminder preference.
-PT-17297,2026-12,General care,5,0,6,3400,,0.024201127264310507,Low,Confirm the next visit and reminder preference.
-PT-17614,2026-12,Orthopedics,12,0,7,3500,,0.024185657323878194,Low,Confirm the next visit and reminder preference.
-PT-17546,2026-12,Pediatrics,26,0,9,1600,,0.02415474636876144,Low,Confirm the next visit and reminder preference.
-PT-17536,2026-12,Cardiology,25,0,9,1100,,0.023466460314368248,Low,Confirm the next visit and reminder preference.
-PT-17709,2026-12,Neurology,32,0,10,900,,0.023451448704319366,Low,Confirm the next visit and reminder preference.
-PT-17727,2026-12,General care,17,0,8,3800,,0.02281193136991755,Low,Confirm the next visit and reminder preference.
-PT-17617,2026-12,General care,24,0,9,4000,,0.022797328690509894,Low,Confirm the next visit and reminder preference.
-PT-17247,2026-12,Neurology,31,0,10,3700,,0.022782735140828316,Low,Confirm the next visit and reminder preference.
-PT-17586,2026-12,Orthopedics,8,0,7,1800,,0.021542118459071984,Low,Confirm the next visit and reminder preference.
-PT-17465,2026-12,General care,27,0,10,2100,,0.020289350045953673,Low,Confirm the next visit and reminder preference.
-PT-17739,2026-12,Neurology,26,0,10,3200,,0.019708983350475762,Low,Confirm the next visit and reminder preference.
-PT-17384,2026-12,General care,9,0,8,3900,,0.0180870623027942,Low,Confirm the next visit and reminder preference.
-PT-17667,2026-12,General care,8,0,8,4000,,0.017568561287652416,Low,Confirm the next visit and reminder preference.
-PT-17382,2026-12,Orthopedics,20,0,10,2300,,0.016553630049531025,Low,Confirm the next visit and reminder preference.
-PT-17651,2026-12,Orthopedics,5,0,8,2000,,0.016099114144219835,Low,Confirm the next visit and reminder preference.
-PT-17570,2026-12,Orthopedics,9,0,9,2400,,0.014741206975120973,Low,Confirm the next visit and reminder preference.
-PT-17624,2026-12,General care,8,0,9,500,,0.014317222907825526,Low,Confirm the next visit and reminder preference.
-PT-17417,2026-12,Pediatrics,6,0,9,4300,,0.013504990988061997,Low,Confirm the next visit and reminder preference.
-PT-17592,2026-12,Orthopedics,13,0,10,4200,,0.013496263708620842,Low,Confirm the next visit and reminder preference.
-PT-17503,2026-12,General care,12,0,10,1300,,0.013107610121735797,Low,Confirm the next visit and reminder preference.
-PT-17363,2026-12,General care,10,0,10,900,,0.012363140160860809,Low,Confirm the next visit and reminder preference.
-PT-17728,2026-12,Pediatrics,8,0,10,2800,,0.01166045409841276,Low,Confirm the next visit and reminder preference.
-PT-17639,2026-12,Cardiology,7,0,10,1700,,0.011324059701154764,Low,Confirm the next visit and reminder preference.
-PT-17485,2026-12,Neurology,6,0,10,3900,,0.010997262018063463,Low,Confirm the next visit and reminder preference.
+id,date,days,missed,visits,lead,churn,split,group,p,band,action
+CL-11722,2016-05-09,10,0,1,28,,review,15+ days,0.14717068023527152,High,Check availability after a long booking delay.
+CL-11642,2016-05-09,10,0,1,10,,review,8–14 days,0.14514312745659266,High,Confirm the next visit and reminder preference.
+CL-11763,2016-05-09,10,0,1,7,,review,1–7 days,0.1448074656015402,High,Confirm the next visit and reminder preference.
+CL-11810,2016-05-09,10,0,1,7,,review,1–7 days,0.1448074656015402,High,Confirm the next visit and reminder preference.
+CL-11702,2016-05-09,10,0,1,4,,review,1–7 days,0.1444724488175007,High,Confirm the next visit and reminder preference.
+CL-11755,2016-05-09,10,0,1,4,,review,1–7 days,0.1444724488175007,High,Confirm the next visit and reminder preference.
+CL-11822,2016-05-09,10,0,1,4,,review,1–7 days,0.1444724488175007,High,Confirm the next visit and reminder preference.
+CL-11686,2016-05-06,7,0,1,58,,review,15+ days,0.13933583955487874,High,Check availability after a long booking delay.
+CL-11830,2016-05-09,6,0,1,61,,review,15+ days,0.13605860426829047,High,Check availability after a long booking delay.
+CL-11838,2016-05-09,7,0,1,21,,review,15+ days,0.1353788333153804,High,Check availability after a long booking delay.
+CL-11733,2016-05-09,6,0,1,52,,review,15+ days,0.1351065174609714,High,Check availability after a long booking delay.
+CL-11670,2016-05-09,7,0,1,14,,review,8–14 days,0.13464095953529867,High,Confirm the next visit and reminder preference.
+CL-11783,2016-05-09,7,0,1,14,,review,8–14 days,0.13464095953529867,High,Confirm the next visit and reminder preference.
+CL-11575,2016-05-06,7,0,1,10,,review,8–14 days,0.13422084396909215,High,Confirm the next visit and reminder preference.
+CL-11643,2016-05-09,7,0,1,10,,review,8–14 days,0.13422084396909215,High,Confirm the next visit and reminder preference.
+CL-11573,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11577,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11594,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11612,2016-05-09,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11617,2016-05-09,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11626,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11646,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11679,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11721,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11723,2016-05-06,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11732,2016-05-09,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11773,2016-05-09,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11782,2016-05-09,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11819,2016-05-09,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11835,2016-05-09,7,0,1,7,,review,1–7 days,0.13390648463152266,High,Confirm the next visit and reminder preference.
+CL-11712,2016-05-09,7,0,1,6,,review,1–7 days,0.13380183658798142,Medium,Confirm the next visit and reminder preference.
+CL-11802,2016-05-09,7,0,1,5,,review,1–7 days,0.13369725770236404,Medium,Confirm the next visit and reminder preference.
+CL-11578,2016-05-09,7,0,1,4,,review,1–7 days,0.13359274794869727,Medium,Confirm the next visit and reminder preference.
+CL-11672,2016-05-06,7,0,1,4,,review,1–7 days,0.13359274794869727,Medium,Confirm the next visit and reminder preference.
+CL-11757,2016-05-06,7,0,1,4,,review,1–7 days,0.13359274794869727,Medium,Confirm the next visit and reminder preference.
+CL-11841,2016-05-09,7,0,1,4,,review,1–7 days,0.13359274794869727,Medium,Confirm the next visit and reminder preference.
+CL-11610,2016-05-09,7,0,1,3,,review,1–7 days,0.13348830730098582,Medium,Confirm the next visit and reminder preference.
+CL-11784,2016-05-09,7,0,1,3,,review,1–7 days,0.13348830730098582,Medium,Confirm the next visit and reminder preference.
+CL-11703,2016-05-06,7,0,1,2,,review,1–7 days,0.13338393573321256,Medium,Confirm the next visit and reminder preference.
+CL-11629,2016-05-06,7,0,1,1,,review,1–7 days,0.13327963321933842,Medium,Confirm the next visit and reminder preference.
+CL-11701,2016-05-06,7,0,1,1,,review,1–7 days,0.13327963321933842,Medium,Confirm the next visit and reminder preference.
+CL-11826,2016-05-06,7,0,1,1,,review,1–7 days,0.13327963321933842,Medium,Confirm the next visit and reminder preference.
+CL-11659,2016-05-09,6,0,1,34,,review,15+ days,0.13321920832815246,Medium,Check availability after a long booking delay.
+CL-11692,2016-05-09,6,0,1,32,,review,15+ days,0.1330108903395495,Medium,Check availability after a long booking delay.
+CL-11647,2016-05-05,6,0,1,16,,review,15+ days,0.13135425912844403,Medium,Check availability after a long booking delay.
+CL-11639,2016-05-05,6,0,1,7,,review,1–7 days,0.1304301217039444,Medium,Confirm the next visit and reminder preference.
+CL-11650,2016-05-09,6,0,1,6,,review,1–7 days,0.13032778162628944,Medium,Confirm the next visit and reminder preference.
+CL-11687,2016-05-05,6,0,1,6,,review,1–7 days,0.13032778162628944,Medium,Confirm the next visit and reminder preference.
+CL-11787,2016-05-09,6,0,1,6,,review,1–7 days,0.13032778162628944,Medium,Confirm the next visit and reminder preference.
+CL-11792,2016-05-09,6,0,1,6,,review,1–7 days,0.13032778162628944,Medium,Confirm the next visit and reminder preference.
+CL-11574,2016-05-09,6,0,1,4,,review,1–7 days,0.13012330626654597,Medium,Confirm the next visit and reminder preference.
+CL-11662,2016-05-09,6,0,1,4,,review,1–7 days,0.13012330626654597,Medium,Confirm the next visit and reminder preference.
+CL-11748,2016-05-05,6,0,1,3,,review,1–7 days,0.1300211709310812,Medium,Confirm the next visit and reminder preference.
+CL-11568,2016-05-05,6,0,1,2,,review,1–7 days,0.12991910378960364,Medium,Confirm the next visit and reminder preference.
+CL-11576,2016-05-05,6,0,1,2,,review,1–7 days,0.12991910378960364,Medium,Confirm the next visit and reminder preference.
+CL-11632,2016-05-05,6,0,1,2,,review,1–7 days,0.12991910378960364,Medium,Confirm the next visit and reminder preference.
+CL-11648,2016-05-05,6,0,1,2,,review,1–7 days,0.12991910378960364,Medium,Confirm the next visit and reminder preference.
+CL-11671,2016-05-05,6,0,1,2,,review,1–7 days,0.12991910378960364,Medium,Confirm the next visit and reminder preference.
+CL-11716,2016-05-05,6,0,1,1,,review,1–7 days,0.1298171048153754,Medium,Confirm the next visit and reminder preference.
+CL-11839,2016-05-04,5,0,1,33,,review,15+ days,0.12965612336050267,Medium,Check availability after a long booking delay.
+CL-11811,2016-05-04,5,0,1,20,,review,15+ days,0.1283377229679429,Medium,Check availability after a long booking delay.
+CL-11655,2016-05-04,5,0,1,19,,review,15+ days,0.12823678254591078,Medium,Check availability after a long booking delay.
+CL-11709,2016-05-09,5,0,1,12,,review,8–14 days,0.12753209426492806,Medium,Confirm the next visit and reminder preference.
+CL-11565,2016-05-04,5,0,1,9,,review,8–14 days,0.12723109851231207,Medium,Confirm the next visit and reminder preference.
+CL-11765,2016-05-04,5,0,1,9,,review,8–14 days,0.12723109851231207,Medium,Confirm the next visit and reminder preference.
+CL-11725,2016-05-03,4,0,1,42,,review,15+ days,0.1271730134777697,Medium,Check availability after a long booking delay.
+CL-11833,2016-05-04,5,0,1,7,,review,1–7 days,0.12703077197005996,Medium,Confirm the next visit and reminder preference.
+CL-11727,2016-05-04,5,0,1,6,,review,1–7 days,0.12693070980499305,Medium,Confirm the next visit and reminder preference.
+CL-11771,2016-05-04,5,0,1,6,,review,1–7 days,0.12693070980499305,Medium,Confirm the next visit and reminder preference.
+CL-11597,2016-05-09,5,0,1,5,,review,1–7 days,0.1268307150075727,Medium,Confirm the next visit and reminder preference.
+CL-11653,2016-05-04,5,0,1,5,,review,1–7 days,0.1268307150075727,Medium,Confirm the next visit and reminder preference.
+CL-11685,2016-05-04,5,0,1,5,,review,1–7 days,0.1268307150075727,Medium,Confirm the next visit and reminder preference.
+CL-11753,2016-05-09,5,0,1,4,,review,1–7 days,0.12673078755048167,Medium,Confirm the next visit and reminder preference.
+CL-11821,2016-05-09,5,0,1,4,,review,1–7 days,0.12673078755048167,Medium,Confirm the next visit and reminder preference.
+CL-11827,2016-05-09,5,0,1,4,,review,1–7 days,0.12673078755048167,Medium,Confirm the next visit and reminder preference.
+CL-11623,2016-05-04,5,0,1,2,,review,1–7 days,0.12653113454792805,Medium,Confirm the next visit and reminder preference.
+CL-11654,2016-05-04,5,0,1,2,,review,1–7 days,0.12653113454792805,Medium,Confirm the next visit and reminder preference.
+CL-11729,2016-05-04,5,0,1,2,,review,1–7 days,0.12653113454792805,Medium,Confirm the next visit and reminder preference.
+CL-11604,2016-05-09,3,0,1,69,,review,15+ days,0.12651524845929887,Medium,Check availability after a long booking delay.
+CL-11751,2016-05-04,5,0,1,1,,review,1–7 days,0.12643140894774083,Medium,Confirm the next visit and reminder preference.
+CL-11601,2016-05-02,3,0,1,62,,review,15+ days,0.12581865501468278,Medium,Check availability after a long booking delay.
+CL-11705,2016-05-09,4,0,1,27,,review,15+ days,0.12567771022104876,Medium,Check availability after a long booking delay.
+CL-11812,2016-05-03,4,0,1,22,,review,15+ days,0.1251826315132628,Medium,Check availability after a long booking delay.
+CL-11700,2016-05-09,4,0,1,19,,review,15+ days,0.12488638712719947,Medium,Check availability after a long booking delay.
+CL-11768,2016-05-09,4,0,1,19,,review,15+ days,0.12488638712719947,Medium,Check availability after a long booking delay.
+CL-11743,2016-05-03,4,0,1,18,,review,15+ days,0.12478777263918851,Medium,Check availability after a long booking delay.
+CL-11808,2016-05-06,4,0,1,16,,review,15+ days,0.12459074395814292,Medium,Check availability after a long booking delay.
+CL-11724,2016-05-02,3,0,1,42,,review,15+ days,0.12384646241151627,Medium,Check availability after a long booking delay.
+CL-11582,2016-05-09,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11589,2016-05-06,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11605,2016-05-09,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11619,2016-05-09,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11637,2016-05-03,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11649,2016-05-09,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11726,2016-05-09,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11754,2016-05-03,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11786,2016-05-09,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11820,2016-05-03,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11828,2016-05-09,4,0,1,4,,review,1–7 days,0.12341416847677804,Medium,Confirm the next visit and reminder preference.
+CL-11772,2016-05-06,4,0,1,2,,review,1–7 days,0.12321900325354997,Medium,Confirm the next visit and reminder preference.
+CL-11813,2016-05-06,4,0,1,2,,review,1–7 days,0.12321900325354997,Medium,Confirm the next visit and reminder preference.
+CL-11837,2016-05-06,4,0,1,2,,review,1–7 days,0.12321900325354997,Medium,Confirm the next visit and reminder preference.
+CL-11581,2016-05-06,4,0,1,1,,review,1–7 days,0.12312152014959336,Medium,Confirm the next visit and reminder preference.
+CL-11598,2016-05-03,4,0,1,1,,review,1–7 days,0.12312152014959336,Medium,Confirm the next visit and reminder preference.
+CL-11600,2016-05-06,4,0,1,1,,review,1–7 days,0.12312152014959336,Medium,Confirm the next visit and reminder preference.
+CL-11634,2016-05-06,4,0,1,1,,review,1–7 days,0.12312152014959336,Medium,Confirm the next visit and reminder preference.
+CL-11756,2016-05-06,4,0,1,1,,review,1–7 days,0.12312152014959336,Medium,Confirm the next visit and reminder preference.
+CL-11668,2016-05-05,3,0,1,34,,review,15+ days,0.12306504672048103,Medium,Check availability after a long booking delay.
+CL-11593,2016-05-02,3,0,1,31,,review,15+ days,0.12277311030634587,Medium,Check availability after a long booking delay.
+CL-11739,2016-05-06,3,0,1,31,,review,15+ days,0.12277311030634587,Medium,Check availability after a long booking delay.
+CL-11762,2016-05-02,3,0,1,31,,review,15+ days,0.12277311030634587,Medium,Check availability after a long booking delay.
+CL-11645,2016-05-05,3,0,1,27,,review,15+ days,0.12238478843662577,Medium,Check availability after a long booking delay.
+CL-11615,2016-05-09,3,0,1,26,,review,15+ days,0.12228787326123641,Medium,Check availability after a long booking delay.
+CL-11625,2016-05-06,3,0,1,25,,review,15+ days,0.12219102414650193,Medium,Check availability after a long booking delay.
+CL-11816,2016-05-02,3,0,1,24,,review,15+ days,0.12209424106431438,Medium,Check availability after a long booking delay.
+CL-11656,2016-05-06,3,0,1,22,,review,15+ days,0.12190087288507158,Medium,Check availability after a long booking delay.
+CL-11779,2016-05-05,3,0,1,20,,review,15+ days,0.12170776849833692,Medium,Check availability after a long booking delay.
+CL-11652,2016-05-09,3,0,1,12,,review,8–14 days,0.12093798436453441,Medium,Confirm the next visit and reminder preference.
+CL-11607,2016-05-05,3,0,1,10,,review,8–14 days,0.12074619555427449,Medium,Confirm the next visit and reminder preference.
+CL-11740,2016-05-05,3,0,1,9,,review,8–14 days,0.12065039957696909,Medium,Confirm the next visit and reminder preference.
+CL-11658,2016-05-02,3,0,1,7,,review,1–7 days,0.12045900433626448,Medium,Confirm the next visit and reminder preference.
+CL-11745,2016-05-02,3,0,1,7,,review,1–7 days,0.12045900433626448,Medium,Confirm the next visit and reminder preference.
+CL-11804,2016-05-05,3,0,1,7,,review,1–7 days,0.12045900433626448,Medium,Confirm the next visit and reminder preference.
+CL-11569,2016-05-02,3,0,1,6,,review,1–7 days,0.1203634050161243,Medium,Confirm the next visit and reminder preference.
+CL-11760,2016-05-02,3,0,1,6,,review,1–7 days,0.1203634050161243,Medium,Confirm the next visit and reminder preference.
+CL-11664,2016-05-02,3,0,1,5,,review,1–7 days,0.12026787119160733,Medium,Confirm the next visit and reminder preference.
+CL-11673,2016-05-09,3,0,1,5,,review,1–7 days,0.12026787119160733,Medium,Confirm the next visit and reminder preference.
+CL-11801,2016-05-02,3,0,1,5,,review,1–7 days,0.12026787119160733,Medium,Confirm the next visit and reminder preference.
+CL-11579,2016-05-02,3,0,1,4,,review,1–7 days,0.120172402834307,Medium,Confirm the next visit and reminder preference.
+CL-11691,2016-05-02,3,0,1,4,,review,1–7 days,0.120172402834307,Medium,Confirm the next visit and reminder preference.
+CL-11706,2016-05-02,3,0,1,4,,review,1–7 days,0.120172402834307,Medium,Confirm the next visit and reminder preference.
+CL-11744,2016-05-09,3,0,1,4,,review,1–7 days,0.120172402834307,Medium,Confirm the next visit and reminder preference.
+CL-11750,2016-05-09,3,0,1,4,,review,1–7 days,0.120172402834307,Medium,Confirm the next visit and reminder preference.
+CL-11800,2016-05-02,3,0,1,4,,review,1–7 days,0.120172402834307,Medium,Confirm the next visit and reminder preference.
+CL-11823,2016-05-02,3,0,1,4,,review,1–7 days,0.120172402834307,Medium,Confirm the next visit and reminder preference.
+CL-11621,2016-05-05,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11636,2016-05-02,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11638,2016-05-02,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11641,2016-05-05,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11663,2016-05-06,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11674,2016-05-02,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11677,2016-05-02,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11683,2016-05-06,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11699,2016-05-05,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11731,2016-05-09,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11735,2016-05-05,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11738,2016-05-05,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11788,2016-05-09,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11791,2016-05-09,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11817,2016-05-09,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11818,2016-05-02,3,0,1,3,,review,1–7 days,0.12007699991580217,Medium,Confirm the next visit and reminder preference.
+CL-11807,2016-05-04,2,0,1,36,,review,15+ days,0.12002173180937527,Low,Check availability after a long booking delay.
+CL-11603,2016-05-06,3,0,1,2,,review,1–7 days,0.11998166240765748,Low,Confirm the next visit and reminder preference.
+CL-11608,2016-05-05,3,0,1,2,,review,1–7 days,0.11998166240765748,Low,Confirm the next visit and reminder preference.
+CL-11660,2016-05-05,3,0,1,2,,review,1–7 days,0.11998166240765748,Low,Confirm the next visit and reminder preference.
+CL-11661,2016-05-05,3,0,1,2,,review,1–7 days,0.11998166240765748,Low,Confirm the next visit and reminder preference.
+CL-11707,2016-05-05,3,0,1,2,,review,1–7 days,0.11998166240765748,Low,Confirm the next visit and reminder preference.
+CL-11777,2016-05-05,3,0,1,2,,review,1–7 days,0.11998166240765748,Low,Confirm the next visit and reminder preference.
+CL-11795,2016-05-06,3,0,1,2,,review,1–7 days,0.11998166240765748,Low,Confirm the next visit and reminder preference.
+CL-11794,2016-05-04,2,0,1,35,,review,15+ days,0.11992643220178074,Low,Check availability after a long booking delay.
+CL-11599,2016-05-06,3,0,1,1,,review,1–7 days,0.11988639028142327,Low,Confirm the next visit and reminder preference.
+CL-11805,2016-05-05,2,0,1,23,,review,15+ days,0.11878792725985536,Low,Check availability after a long booking delay.
+CL-11704,2016-05-05,2,0,1,21,,review,15+ days,0.11859908808995007,Low,Check availability after a long booking delay.
+CL-11749,2016-05-05,2,0,1,17,,review,15+ days,0.11822218910715945,Low,Check availability after a long booking delay.
+CL-11586,2016-05-05,2,0,1,16,,review,15+ days,0.11812812656019561,Low,Check availability after a long booking delay.
+CL-11806,2016-05-06,2,0,1,16,,review,15+ days,0.11812812656019561,Low,Check availability after a long booking delay.
+CL-11717,2016-05-03,1,0,1,47,,review,15+ days,0.11788577954502151,Low,Check availability after a long booking delay.
+CL-11602,2016-05-05,2,0,1,9,,review,8–14 days,0.11747150213967308,Low,Confirm the next visit and reminder preference.
+CL-11689,2016-05-05,2,0,1,9,,review,8–14 days,0.11747150213967308,Low,Confirm the next visit and reminder preference.
+CL-11698,2016-05-05,2,0,1,9,,review,8–14 days,0.11747150213967308,Low,Confirm the next visit and reminder preference.
+CL-11583,2016-05-04,2,0,1,8,,review,8–14 days,0.1173779573640912,Low,Confirm the next visit and reminder preference.
+CL-11595,2016-05-04,2,0,1,8,,review,8–14 days,0.1173779573640912,Low,Confirm the next visit and reminder preference.
+CL-11609,2016-05-05,2,0,1,8,,review,8–14 days,0.1173779573640912,Low,Confirm the next visit and reminder preference.
+CL-11665,2016-05-04,2,0,1,8,,review,8–14 days,0.1173779573640912,Low,Confirm the next visit and reminder preference.
+CL-11684,2016-05-04,2,0,1,7,,review,1–7 days,0.1172844771803646,Low,Confirm the next visit and reminder preference.
+CL-11775,2016-05-04,2,0,1,7,,review,1–7 days,0.1172844771803646,Low,Confirm the next visit and reminder preference.
+CL-11774,2016-05-05,2,0,1,6,,review,1–7 days,0.11719106155965762,Low,Confirm the next visit and reminder preference.
+CL-11789,2016-05-05,2,0,1,6,,review,1–7 days,0.11719106155965762,Low,Confirm the next visit and reminder preference.
+CL-11770,2016-05-05,2,0,1,3,,review,1–7 days,0.11691120178710625,Low,Confirm the next visit and reminder preference.
+CL-11567,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11571,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11572,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11584,2016-05-06,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11592,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11614,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11635,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11666,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11667,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11675,2016-05-06,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11696,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11710,2016-05-06,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11711,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11715,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11737,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11741,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11758,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11776,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11780,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11790,2016-05-06,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11799,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11829,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11834,2016-05-04,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11836,2016-05-05,2,0,1,2,,review,1–7 days,0.1168180441298664,Low,Confirm the next visit and reminder preference.
+CL-11588,2016-05-06,1,0,1,35,,review,15+ days,0.11676407698223534,Low,Check availability after a long booking delay.
+CL-11713,2016-05-06,1,0,1,35,,review,15+ days,0.11676407698223534,Low,Check availability after a long booking delay.
+CL-11624,2016-05-04,2,0,1,1,,review,1–7 days,0.11672495089127727,Low,Confirm the next visit and reminder preference.
+CL-11628,2016-05-06,2,0,1,1,,review,1–7 days,0.11672495089127727,Low,Confirm the next visit and reminder preference.
+CL-11736,2016-05-05,2,0,1,1,,review,1–7 days,0.11672495089127727,Low,Confirm the next visit and reminder preference.
+CL-11620,2016-05-04,1,0,1,27,,review,15+ days,0.11602143049998469,Low,Check availability after a long booking delay.
+CL-11631,2016-05-03,1,0,1,27,,review,15+ days,0.11602143049998469,Low,Check availability after a long booking delay.
+CL-11781,2016-05-05,1,0,1,20,,review,15+ days,0.11537498426826075,Low,Check availability after a long booking delay.
+CL-11680,2016-05-06,1,0,1,16,,review,15+ days,0.11500699433119305,Low,Check availability after a long booking delay.
+CL-11570,2016-05-03,1,0,1,13,,review,8–14 days,0.1147316724091012,Low,Confirm the next visit and reminder preference.
+CL-11840,2016-05-03,1,0,1,13,,review,8–14 days,0.1147316724091012,Low,Confirm the next visit and reminder preference.
+CL-11708,2016-05-05,1,0,1,10,,review,8–14 days,0.11445692435298155,Low,Confirm the next visit and reminder preference.
+CL-11678,2016-05-05,1,0,1,9,,review,8–14 days,0.11436546905717926,Low,Confirm the next visit and reminder preference.
+CL-11734,2016-05-04,1,0,1,9,,review,8–14 days,0.11436546905717926,Low,Confirm the next visit and reminder preference.
+CL-11651,2016-05-04,1,0,1,7,,review,1–7 days,0.11418274937466383,Low,Confirm the next visit and reminder preference.
+CL-11730,2016-05-06,1,0,1,7,,review,1–7 days,0.11418274937466383,Low,Confirm the next visit and reminder preference.
+CL-11761,2016-05-03,1,0,1,7,,review,1–7 days,0.11418274937466383,Low,Confirm the next visit and reminder preference.
+CL-11613,2016-05-04,1,0,1,6,,review,1–7 days,0.11409148492948913,Low,Confirm the next visit and reminder preference.
+CL-11630,2016-05-04,1,0,1,6,,review,1–7 days,0.11409148492948913,Low,Confirm the next visit and reminder preference.
+CL-11669,2016-05-03,1,0,1,5,,review,1–7 days,0.1140002840427103,Low,Confirm the next visit and reminder preference.
+CL-11720,2016-05-03,1,0,1,4,,review,1–7 days,0.11390914668506888,Low,Confirm the next visit and reminder preference.
+CL-11693,2016-05-04,1,0,1,2,,review,1–7 days,0.1137270624401098,Low,Confirm the next visit and reminder preference.
+CL-11697,2016-05-05,1,0,1,2,,review,1–7 days,0.1137270624401098,Low,Confirm the next visit and reminder preference.
+CL-11714,2016-05-04,1,0,1,2,,review,1–7 days,0.1137270624401098,Low,Confirm the next visit and reminder preference.
+CL-11580,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11590,2016-05-05,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11611,2016-05-06,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11616,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11618,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11622,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11633,2016-05-05,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11644,2016-05-06,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11657,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11681,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11682,2016-05-05,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11688,2016-05-05,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11690,2016-05-05,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11694,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11718,2016-05-05,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11719,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11742,2016-05-06,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11746,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11747,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11764,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11767,2016-05-05,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11769,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11778,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11793,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11803,2016-05-04,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11814,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11815,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11824,2016-05-03,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11832,2016-05-06,1,0,1,1,,review,1–7 days,0.11363611549422062,Low,Confirm the next visit and reminder preference.
+CL-11596,2016-05-09,6,0,2,27,,review,15+ days,0.0960883453524968,Low,Check availability after a long booking delay.
+CL-11627,2016-05-09,5,0,2,5,,review,1–7 days,0.09181843233333098,Low,Confirm the next visit and reminder preference.
+CL-11796,2016-05-04,5,1,1,2,,review,1–7 days,0.09122964649237002,Low,Confirm the next visit and reminder preference.
+CL-11797,2016-05-06,3,0,2,7,,review,1–7 days,0.08703034862967783,Low,Confirm the next visit and reminder preference.
+CL-11766,2016-05-06,3,1,1,8,,review,8–14 days,0.08675497181673461,Low,Confirm the next visit and reminder preference.
+CL-11591,2016-05-09,3,0,2,3,,review,1–7 days,0.08674389933656705,Low,Confirm the next visit and reminder preference.
+CL-11676,2016-05-06,3,0,2,3,,review,1–7 days,0.08674389933656705,Low,Confirm the next visit and reminder preference.
+CL-11759,2016-05-09,3,0,2,3,,review,1–7 days,0.08674389933656705,Low,Confirm the next visit and reminder preference.
+CL-11785,2016-05-06,3,0,2,3,,review,1–7 days,0.08674389933656705,Low,Confirm the next visit and reminder preference.
+CL-11728,2016-05-06,3,1,1,2,,review,1–7 days,0.08632684815221928,Low,Confirm the next visit and reminder preference.
+CL-11566,2016-05-06,2,0,2,28,,review,15+ days,0.08613236858392018,Low,Check availability after a long booking delay.
+CL-11587,2016-05-04,2,1,1,8,,review,8–14 days,0.08438345056762393,Low,Confirm the next visit and reminder preference.
+CL-11798,2016-05-06,2,0,2,2,,review,1–7 days,0.0843029475051476,Low,Confirm the next visit and reminder preference.
+CL-11809,2016-05-04,2,0,2,2,,review,1–7 days,0.0843029475051476,Low,Confirm the next visit and reminder preference.
+CL-11831,2016-05-04,2,1,1,2,,review,1–7 days,0.08396595401544703,Low,Confirm the next visit and reminder preference.
+CL-11585,2016-05-06,1,0,2,1,,review,1–7 days,0.08192452174967124,Low,Confirm the next visit and reminder preference.
+CL-11825,2016-05-06,1,0,2,1,,review,1–7 days,0.08192452174967124,Low,Confirm the next visit and reminder preference.
+CL-11640,2016-05-06,1,1,1,1,,review,1–7 days,0.08159618860322167,Low,Confirm the next visit and reminder preference.
+CL-11752,2016-05-09,6,2,1,5,,review,1–7 days,0.06708064652578538,Low,Review missed visits and offer a new slot.
+CL-11606,2016-05-09,4,0,3,10,,review,8–14 days,0.06417690490994883,Low,Confirm the next visit and reminder preference.
+CL-11695,2016-05-04,1,0,3,5,,review,1–7 days,0.05867770195155538,Low,Confirm the next visit and reminder preference.

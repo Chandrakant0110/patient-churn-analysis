@@ -16,7 +16,7 @@
     </aside>
     <main>
       <header>
-        <span id="source">Synthetic data</span
+        <span id="source">Appointment records</span
         ><button id="upload"><i data-lucide="upload"></i>Import CSV</button
         ><button id="export" class="primary">
           <i data-lucide="download"></i>Export scores
@@ -25,7 +25,7 @@
       <section>
         <div class="row">
           <h1></h1>
-          <select id="dept" aria-label="Department"></select>
+          <select id="dept" aria-label="Booking delay"></select>
         </div>
         <p id="dates"></p>
         <div id="overview">
@@ -34,18 +34,18 @@
             <article>
               <div class="row">
                 <div>
-                  <h2>Churn trend</h2>
+                  <h2>Non-return by appointment date</h2>
                   <small id="trend"></small>
                 </div>
                 <select id="range" aria-label="Trend months">
-                  <option value="12">Last 12 cohorts</option>
-                  <option value="6">Last 6 cohorts</option>
+                  <option value="100000">All dates</option>
+                  <option value="3">Last 3 dates</option>
                 </select>
               </div>
               <div class="plot"><canvas></canvas></div>
             </article>
             <article>
-              <h2>Risk distribution</h2>
+              <h2>Relative risk · Review set</h2>
               <div id="risk"></div>
             </article>
           </div>
