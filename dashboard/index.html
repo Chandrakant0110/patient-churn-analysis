@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Careloop · Patient retention</title>
+  </head>
+  <body>
+    <aside>
+      <strong><i data-lucide="activity"></i>Careloop</strong>
+      <nav></nav>
+      <div class="bottom">
+        <button id="info"><i data-lucide="circle-help"></i>Metric guide</button
+        ><small>Public overview<br />Aggregate results only</small>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span id="source">Vitória · Brazil · 2016</span
+        ><button id="export" class="primary">
+          <i data-lucide="download"></i><span>Export cohorts</span>
+        </button>
+      </header>
+      <section>
+        <div class="row">
+          <h1></h1>
+          <select id="range" aria-label="Cohort dates">
+            <option value="100000">All dates</option>
+            <option value="3">Last 3 dates</option>
+          </select>
+        </div>
+        <p id="dates"></p>
+        <div id="overview">
+          <div class="cards"></div>
+          <div class="graphs">
+            <article>
+              <div class="row">
+                <div>
+                  <h2>Non-return by appointment date</h2>
+                  <small id="trend"></small>
+                </div>
+              </div>
+              <div class="plot"><canvas role="img"></canvas></div>
+            </article>
+            <article>
+              <h2>Relative risk · Review set</h2>
+              <div id="risk"></div>
+            </article>
+          </div>
+        </div>
+
+        <article id="cohort"></article>
+        <article id="model"></article>
+      </section>
+    </main>
+    <dialog aria-label="Metric guide">
+      <button id="close">Close</button>
+      <div></div>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

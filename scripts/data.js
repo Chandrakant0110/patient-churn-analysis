@@ -27,3 +27,25 @@ json("reports/metrics", {
   auc,
   ...metrics,
 });
+// Publish only counts, evaluation results and fitted parameters.
+const grouped = Object.groupBy(
+  rows.filter((r) => r.split !== "review"),
+  (r) => r.date,
+);
+json("dashboard/src/summary", {
+  groups: Object.keys(grouped)
+    .sort()
+    .map((month) => ({
+      month,
+      n: grouped[month].length,
+      lost: grouped[month].reduce((s, r) => s + r.churn, 0),
+    })),
+  counts: ["Low", "Medium", "High"].map(
+    (band) => current.filter((r) => r.band === band).length,
+  ),
+  train,
+  test,
+  auc,
+  metrics,
+  model,
+});

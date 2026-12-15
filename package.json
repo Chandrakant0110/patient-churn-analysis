@@ -7,7 +7,9 @@
     "build": "vite build",
     "test": "node --test tests/model.test.js",
     "browser": "node tests/browser.mjs",
-    "data": "node scripts/data.js"
+    "data": "node scripts/data.js",
+    "audit:live": "node tests/live.mjs",
+    "build:public": "vite build dashboard --outDir ../dist-public"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",

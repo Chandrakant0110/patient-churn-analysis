@@ -9,3 +9,5 @@ dist/
 !data/splits/review.csv
 !reports/holdout.csv
 !reports/scores.csv
+
+dist-public/
