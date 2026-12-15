@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Careloop · Patient retention</title>
+  </head>
+  <body>
+    <aside>
+      <strong><i data-lucide="activity"></i>Careloop</strong>
+      <nav></nav>
+      <div class="bottom">
+        <button id="info"><i data-lucide="circle-help"></i>Metric guide</button
+        ><small>Local workspace<br />Data stays in your browser</small>
+      </div>
+    </aside>
+    <main>
+      <header>
+        <span id="source">Synthetic data</span
+        ><button id="upload"><i data-lucide="upload"></i>Import CSV</button
+        ><button id="export" class="primary">
+          <i data-lucide="download"></i>Export scores
+        </button>
+      </header>
+      <section>
+        <div class="row">
+          <h1></h1>
+          <select id="dept" aria-label="Department"></select>
+        </div>
+        <p id="dates"></p>
+        <div id="overview">
+          <div class="cards"></div>
+          <div class="graphs">
+            <article>
+              <div class="row">
+                <h2>Churn trend</h2>
+                <select id="range" aria-label="Trend months">
+                  <option value="12">Last 12 months</option>
+                  <option value="6">Last 6 months</option>
+                </select>
+              </div>
+              <div class="plot"><canvas></canvas></div>
+            </article>
+            <article>
+              <h2>Risk distribution</h2>
+              <div id="risk"></div>
+            </article>
+          </div>
+        </div>
+        <article id="list">
+          <div class="row">
+            <h2>Patient risk scores</h2>
+            <input
+              type="search"
+              placeholder="Search patient ID"
+              aria-label="Search patient ID"
+            /><select id="band" aria-label="Risk level">
+              <option>All levels</option>
+              <option>High</option>
+              <option>Medium</option>
+              <option>Low</option>
+            </select>
+          </div>
+          <div id="scores"></div>
+          <footer></footer>
+        </article>
+        <article id="cohort"></article>
+        <article id="model"></article>
+      </section>
+    </main>
+    <dialog>
+      <button id="close">Close</button>
+      <div></div>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
